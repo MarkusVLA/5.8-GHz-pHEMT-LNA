@@ -205,7 +205,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -214,6 +214,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "946514d2-e4c8-4a21-8e62-9834e6e30126")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27281d27-f7a3-45a1-9536-e2c8d4671419")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -363,6 +389,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8fa03cfe-0d5c-4d93-8b7a-5099408043c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb4abff0-bc3a-4af7-ba4d-d891393f57b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07ac1140-7d01-41ae-ae4d-ba75f13826a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/f120eae4-a178-4d71-a2e2-fa850d6fc8f3/9388fd75-91d1-4b4d-8e86-f1e3e09ac65a/524e570c-a8cd-4fe1-bb71-2d61c9a1bd58")
 		(sheetname "/top-level/Power/")
@@ -481,7 +546,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -490,6 +555,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C28323"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea5e773b-42a8-48aa-9c15-fdd6093dd328")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7f21f21-0a44-47de-8e1f-5dc781a1ef5e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -648,6 +739,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62de1c61-3388-4edf-b5c4-c1fe3eae8970")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9199ccc1-9dda-41bc-809f-f919c2002e29")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91e7de4d-cff5-4368-b7b3-66d78bfab9ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/f120eae4-a178-4d71-a2e2-fa850d6fc8f3/9388fd75-91d1-4b4d-8e86-f1e3e09ac65a/4e432dda-239b-40f4-8fb2-b962bc9e0034")
 		(sheetname "/top-level/Power/")
@@ -766,7 +896,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD071KL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -775,6 +905,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852624"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f6a188e-4e5b-494a-a0aa-49d946d49031")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fc173c7-3bba-4922-9b15-f8d0cb069910")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -940,7 +1096,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -949,6 +1105,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "853c2c8a-c1a2-4a14-8956-6c1ffc6e7f23")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7366929-f931-4983-b81c-d1cb18001339")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1114,7 +1296,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD0749K9L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1123,6 +1305,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852808"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "567a5200-2b78-4c79-8172-c991f2ee52ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa2c3bca-0c41-4230-be8e-7e2949234f27")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1339,7 +1547,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1348,6 +1556,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81b468f8-e984-444e-96e4-f257d18f1f83")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2cb7a221-6a56-488e-a3fb-6dfda0a3cf05")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1518,7 +1752,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1527,6 +1761,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15849"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27e642ef-8864-4b1b-89a3-f4ac96d3218e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7499bca7-634c-4460-a2a2-05a8e25d1ef6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1692,7 +1952,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRE07100KL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1701,6 +1961,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C136979"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "807d9f5c-ddcf-4586-a06d-dc6e0fd803e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f46ffb85-3ce3-4ed6-a931-30cab7532a9d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1866,7 +2152,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "AC0402FR-07787KL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1875,6 +2161,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C727957"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f41584b4-7829-4190-9225-7fa4f79f6d90")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "424b2bc7-3dd9-40bf-a2bb-5f7d5d5e30b6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2041,7 +2353,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2050,6 +2362,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f75793da-fe94-407b-9865-793c16ef9649")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc4ff179-5afe-4ca5-aff0-a67506d8edd2")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2183,6 +2521,45 @@
 			(effects
 				(font
 					(size 0.6 0.6)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C581220"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "555b9990-e909-45d4-9f92-14538de9491f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "OP1177ARMZ-R7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3084ffd6-939d-481a-8808-7bf8f84b44d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "802d50dd-1a81-443a-a09b-c4cc3fe4393b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2569,7 +2946,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2578,6 +2955,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d5431b0-bbf3-4153-9bf2-35639ec54044")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a7187da-b3f7-40d7-abef-30cba746eb44")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2757,7 +3160,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2766,6 +3169,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b15efa4-df7a-48d0-9811-503cc41cfb57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec5e4b6d-40da-493a-b83c-bdc0f9778b12")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2892,7 +3321,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "GRM1555C1H2R0BA01D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2901,6 +3330,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C85937"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ca71281-da90-4570-a877-dfbabca2b546")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f6f3ad1-3c94-472f-8696-50f0d6855fd9")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3086,7 +3541,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3095,6 +3550,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C28323"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80d0d878-9332-49fc-937e-37dfbcd8accd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b7a9c0d-ba06-464e-8bea-7b54dd686974")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3252,6 +3733,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09e2d4ee-3742-4c5f-b34d-5626eb4f46b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f566b055-d43c-4187-a4f7-0e18a1079be2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23407cce-839f-469f-846f-89cef7aa3bef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/f120eae4-a178-4d71-a2e2-fa850d6fc8f3/d678bb8f-027d-489f-84b0-b35d12d10c97/6881a8a8-0564-49b8-8d80-0f4bbe7884c6")
 		(sheetname "/top-level/LNA/")
@@ -3386,7 +3906,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3395,6 +3915,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a80fd79-f0ab-433c-8225-c8c7139b807e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8580621-f14f-43bb-8faa-9e7b73448183")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3551,7 +4097,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL21A475KAQNNNE"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3560,6 +4106,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1779"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78b3a932-cd68-4194-b90c-ad40bd1e40e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b409f0d2-8c4c-43dc-960f-767b76549195")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3725,7 +4297,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MCS0402MD1004BE000"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3734,6 +4306,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C4334825"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e0d84da-105e-4d83-a787-5a899aefdd41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Intertech"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5e661e2-496d-489e-a016-050e61e0f01f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3899,7 +4497,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3908,6 +4506,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C19666"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b60fc9e-0fae-4d9d-bccf-ea02c13323c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ff65814-8964-4bcf-91aa-47053c4bfce7")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4095,7 +4719,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CPF0402B402KE1"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4104,6 +4728,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C4122762"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "109dd3f3-4b74-4f84-86e2-abdc9b6d362e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "146abb1e-2f06-4e61-900e-888ced9411f8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4291,7 +4941,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "LT3045EMSE#PBF"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4300,6 +4950,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C580012"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3329d45a-bc94-44e5-8d03-29c902f9b6d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices\r"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c49ab444-53d7-4f2f-b607-027d86413010")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4953,7 +5629,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402B223K500NT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4962,6 +5638,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1532"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cee0628-fc14-4595-86dd-6d8ca69b04c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba4259fc-acb0-4565-940c-026c359fa827")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5111,6 +5813,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C100044"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8630b665-4c06-48c5-a5d0-1b76130d6010")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-070RL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fee27596-d07e-4b0b-8dcd-db24a5d16c4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dda7e943-20dd-4b42-9b39-51ab64346659")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5266,7 +6007,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "LT8331EMSE#PBF"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5275,6 +6016,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C117375"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f71b5da4-0469-426d-8595-4155b677476b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ca09329-3ad1-4021-8afd-55344df22cc7")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5655,7 +6422,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5664,6 +6431,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46589bdb-29d7-4b14-8fb4-ed2b7354b3aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cce153ed-e198-4358-97cb-4367a8b94389")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5829,7 +6622,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "BLM18BD102SN1D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5838,6 +6631,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C78748"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3863656f-5575-461a-bef3-4411f1160e40")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72bba848-d0c2-4cce-9624-62e74b241edc")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6004,12 +6823,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KB54PNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "31a0db23-83ef-412e-9790-baaa4907288a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C307331"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9499ba2-3132-4163-a642-9db8d608e569")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63c80fb6-c2cc-40d1-bc93-f037775b93d7")
 			(effects
 				(font
 					(size 1 1)
@@ -6176,7 +7021,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "AT0402BRD0730K1L"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6185,6 +7030,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C850952"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f8a5cf3-faa5-4eab-8601-79f3a58b874b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11811d3d-72fd-4d2a-b5e1-f47c10dd3d4b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6366,7 +7237,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6375,6 +7246,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4aef3196-771c-4169-8a05-6f87075dfca4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c61d2fec-7bd4-44e2-bb8c-d7f5666b59ae")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6501,7 +7398,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "AT0402DRD07249RL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6510,6 +7407,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C851301"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "003ffffb-22c1-4a13-88c5-5f4a87c0cdf7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d409866-c117-4ba9-b63d-8135fbbfb1c0")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6697,7 +7620,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "C3216X5R1V226MTJ00E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6706,6 +7629,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C342620"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ed64b4b-67af-4138-861e-80ae8f5e1ede")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c10b8a9-f027-46dc-a1d8-cbd9b4d10d91")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6871,7 +7820,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KB54PNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6880,6 +7829,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C307331"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5075f188-6fce-492b-8c6c-53e4de4b1b78")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55325425-15d1-47bd-b1b9-837bfd624c1e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7033,6 +8008,45 @@
 			(effects
 				(font
 					(size 1.27 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C86299"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f3149e6-4f56-460e-ab31-01e5f43d1fc2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "BAT54JFILM"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1708373-ac64-473f-a1a6-c557573dff44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "997d7bd1-1e14-4084-b1e7-0230bf04ac3f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7326,7 +8340,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "GRM21BR61H106KE43L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7335,6 +8349,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C440198"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6a906e7-58dc-4edf-b470-f24147412196")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1aec101-59bd-4966-98c4-2bf08bdedaea")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7515,6 +8555,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1564fac-4f7b-4212-8b08-3e54e5613678")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a4e2a0f-fd93-40da-8523-26d8a7362bf5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb72e38a-26a6-4aae-914e-270abbff47cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/f120eae4-a178-4d71-a2e2-fa850d6fc8f3/d678bb8f-027d-489f-84b0-b35d12d10c97/4788163d-9183-48be-adbe-edaeb4ce9a1b")
 		(sheetname "/top-level/LNA/")
@@ -7622,6 +8701,45 @@
 			(effects
 				(font
 					(size 1.27 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61259b52-2db5-43d2-9b42-1242992c08c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8eede742-5872-4f3a-8c57-daac24c38f66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf9c3869-2447-42e9-b690-a7de23a2acd2")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7789,12 +8907,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "142-0761-821"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4598eb01-ef4d-4d68-8533-e7b2d88c0e10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9460e9b-a45d-4774-b52c-79ea66643e3d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Johnson / Cinch Connectivity Solutions "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33ac1d56-a208-4e50-aea2-abba5a7755d4")
 			(effects
 				(font
 					(size 1 1)
@@ -7812,7 +8956,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -8083,7 +9227,7 @@
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" "CE3512K2"
 			(at 0 2.9 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8128,6 +9272,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C146230"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cd09bec-9aed-4fab-aa80-f735e42c186e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "California Eastern Laboratories"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5223fd5-1597-444e-b524-fbf873ac8ace")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8532,7 +9702,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8541,6 +9711,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c529dbe-ec5a-43d2-bdfd-3203b17fe2a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75b77a5d-1907-48b8-8c38-820660ee9dba")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8735,7 +9931,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8744,6 +9940,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb9fbb2a-893e-442c-9040-dc588461720a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cf840bd-18eb-4143-8b09-06c267382899")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8904,7 +10126,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MSD7342-333MLC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8913,6 +10135,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C39775705"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0577ad4-2e4f-488b-b6fe-26cd804a8412")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Coilcraft"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f43d431a-612d-444f-8dbd-ff8edd0ec7ff")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9263,7 +10511,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRB0710KL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9272,6 +10520,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852332"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f190b6b2-1443-4f96-b66a-83d1945b3bea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9aece55e-2409-43de-a421-aefe5c5985ac")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9437,7 +10711,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRB0710KL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9446,6 +10720,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852332"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a832dbe9-b961-4cc0-be84-c1a0c9500884")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1128ba0-986b-4ee9-ab10-dc9a1018f270")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9610,12 +10910,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3092cebc-53b5-4f0c-952d-41805d6c2614")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb718e90-a474-4d9e-8584-c499449d6048")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bec96d06-67bd-45db-996a-f47748ab528e")
 			(effects
 				(font
 					(size 1 1)
@@ -9783,12 +11109,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRB0710KL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c12ec291-7a97-4231-a355-90bfccc63877")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852332"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2a34823-b9b3-4de0-9757-c6be4ac092d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59e7bd2b-344d-4d98-ac73-57e6aaf529a9")
 			(effects
 				(font
 					(size 1 1)
@@ -9949,7 +11301,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "DFLS1100Q-7"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9958,6 +11310,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C460871"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7470806f-81a7-4199-9a2d-5c523f22f56a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "22ddd7ee-b579-426a-9829-c40e5a12bf35")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10261,7 +11639,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD071KL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10270,6 +11648,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852624"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8bad563e-8c4d-427c-b34c-322ba060c5a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d36c21a5-89b9-4cfc-8839-9225532cc597")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10428,6 +11832,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8134e9d9-1ceb-4dcb-88b2-264ba529e8d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6071c743-d17f-4381-95b7-05058934ab18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19365a43-5a24-4c86-a19c-71f8ec229feb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/f120eae4-a178-4d71-a2e2-fa850d6fc8f3/9388fd75-91d1-4b4d-8e86-f1e3e09ac65a/9ba6f6f0-9989-4da9-8999-d1c60f1b3efe")
 		(sheetname "/top-level/Power/")
@@ -10546,7 +11989,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KB54PNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10555,6 +11998,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C307331"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7a11962-ead4-474b-b955-c1e5435e940f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50a5dca9-e4e4-419e-b8c6-24e19ff0c74d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10720,7 +12189,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10729,6 +12198,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b714b76f-b160-4ea6-a616-2b6d7d8e80b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f70e624-f2bf-49af-8d36-5b044913f0c0")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10894,7 +12389,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "BLM18BD102SN1D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10903,6 +12398,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C78748"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e7ab7fd-4728-429a-9afe-0db388dbcd2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93cd50b2-f33d-48ea-b397-c4d2fd5b43c9")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11070,7 +12591,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL21A475KAQNNNE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11079,6 +12600,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1779"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "101f5df8-be0b-42f4-8eda-4f8fcd4e6565")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "230b9d76-e07f-4884-b5e5-e6ce621f5580")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11269,6 +12816,19 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2651119"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72794750-e019-4495-9afc-b8e343ddf408")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11595,7 +13155,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11604,6 +13164,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57ceaed3-7ae3-48ab-a60f-8423f588be9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb05d376-fadf-4a69-b06e-cb0bd7746f31")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11741,7 +13327,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRB0710KL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11750,6 +13336,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852332"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea145a3a-67c9-4bc2-afe9-b73cfceaa2cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c53caff6-c5c9-4b4b-aa4e-945eeffff86f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11915,7 +13527,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11924,6 +13536,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b854894d-ab99-4e0a-bbc3-fb1cc119d347")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbdb9f1b-bdef-4393-a56b-35b301423fca")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12089,7 +13727,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "GRM21BR61H106KE43L"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12098,6 +13736,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C440198"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eacecb6d-5945-4b0c-9ccd-5d5ff8477f66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18d5afbf-a9aa-45c5-a561-29768e8f94d6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12279,7 +13943,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12288,6 +13952,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "569d7623-e435-4bec-9344-0271c09dce10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "163adfae-71e7-4304-8a8c-3abce6480ed3")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12444,7 +14134,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402CG101J500NT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12453,6 +14143,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1546"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ad3ec14-4656-45db-a6f6-55b92781e7a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c48d0b7c-99e7-4f6d-8dbf-4aa76fb777e5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12640,7 +14356,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRB0710KL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12649,6 +14365,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852332"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "137713d6-a230-454d-aa2f-204b1b8cff52")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e325c6b5-f377-4486-9035-49312f6c2179")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12814,7 +14556,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MCS0402MD1004BE000"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12823,6 +14565,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C4334825"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14a1f8ea-6add-47db-b413-aab7f611bc68")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Intertech"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6afff9b-655b-4b6b-ac2e-01847f272d12")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12988,7 +14756,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD071KL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12997,6 +14765,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852624"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76914ff7-9ea8-49a2-84a8-7a833b8c3f28")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0be7f0dc-d758-4f87-83db-2241d534ac8f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13149,12 +14943,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "142-0761-821"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "83bf2485-b12c-4445-ba78-018ccf53b62a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a3e072b-783a-447e-86a0-bf683cc191e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Johnson / Cinch Connectivity Solutions "
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06d6f05c-9333-4f49-9ee7-5fd237493cfe")
 			(effects
 				(font
 					(size 1 1)
@@ -13172,7 +14992,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -13489,7 +15309,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD07191KL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13498,6 +15318,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852583"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35b8bd48-c357-403d-b326-7c098d19f15c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2ef8398-8270-42ab-b774-81a791e1f91b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13663,7 +15509,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD071KL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13672,6 +15518,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852624"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc59c134-f039-405f-b2e1-0d4ae00088f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fece223a-8585-44e6-aa32-8a61e5e6c66b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13837,7 +15709,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "AR02BTC2003"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13846,6 +15718,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C317930"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98a17540-86a5-465a-9ecf-7ee291cf0336")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Viking Tech"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19c210de-d23e-4c7e-b885-bc6a044e4619")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14011,7 +15909,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14020,6 +15918,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C28323"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6319fb6e-61fa-4603-9a5d-e77edb9b77df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71e06162-03d3-4450-83cd-1c699c8ef5dc")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14185,7 +16109,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402CG101J500NT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14194,6 +16118,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1546"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cdf6619-23ef-4b25-a11a-d865b34df9a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b055102d-6668-4a08-b529-4fb60bfc047c")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14381,7 +16331,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "GRM1555C1H2R0BA01D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14390,6 +16340,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C85937"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "760d1e94-c18c-4cd1-8701-6d18ef2c2a51")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bb263ed-a463-4766-abb0-ee11865069be")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14576,12 +16552,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD0749K9L"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "78dd99ab-61ae-4de1-b940-3e354d306fb6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852808"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c704370e-af19-4885-a16f-46615781df4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51757eb6-af63-429d-9375-1b5852b40f07")
 			(effects
 				(font
 					(size 1 1)
@@ -14750,7 +16752,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402FRE0727RL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14759,6 +16761,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C854236"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "942c67f6-6f1d-4303-bd2a-d4fc6bc4bd39")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34bbe95d-18f8-4243-a503-ce331deb1c97")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14936,6 +16964,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "430229bb-07c8-4aff-94dc-0a145c5814f8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21c7cbfc-14c1-4a11-9ba0-ddf4e66d4087")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "637c3f58-2712-4f26-b9c1-c4a8a4942eef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/f120eae4-a178-4d71-a2e2-fa850d6fc8f3/d678bb8f-027d-489f-84b0-b35d12d10c97/fc763b83-4f3d-4fec-a7ab-7669db5cf6a1")
 		(sheetname "/top-level/LNA/")
@@ -15050,6 +17117,45 @@
 			(effects
 				(font
 					(size 0.6 0.6)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C581220"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1884a365-ef72-4156-9c43-e55d1876d02d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "OP1177ARMZ-R7"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bea5e10-e80d-4319-882c-1b29e3bce477")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb3b7101-0e64-4a03-85f6-d3374b2c90cf")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15436,7 +17542,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD0749K9L"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15445,6 +17551,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852808"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de5a410e-6b38-40be-9db2-117195ce9934")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d7720a6-e5cd-441b-b591-0a2d67a74eb6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15611,7 +17743,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15620,6 +17752,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16ecd1dc-0575-452e-82cc-f93a6e11f036")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6803763f-569d-428c-8598-704eda2a856b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15746,6 +17904,45 @@
 			(effects
 				(font
 					(size 1.27 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f2db775-d7aa-4fb7-957a-5d117f843910")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7956fa9-b545-4395-b1a4-5d96aba7a185")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27ac1dda-4dc6-49d1-9700-d1d41df5a241")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15926,7 +18123,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "ERA2AEB752X"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15935,6 +18132,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C491096"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f0722d3-e269-4bd5-847c-c035573234cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "PANASONIC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27956b82-92b3-4c2b-8d41-b53da78cc439")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16100,7 +18323,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD071KL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16109,6 +18332,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C852624"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a4b1032-a646-4392-b249-4003da1e057b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68d1e56d-9e99-4100-bf63-d4219db5142f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16274,7 +18523,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16283,6 +18532,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d0685e6-be01-43e5-8826-4da22ee18857")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "337115be-6c50-442b-ac56-c1dc44c0aa39")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16448,7 +18723,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KB54PNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16457,6 +18732,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C307331"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f28fb377-c443-447a-95dc-c9700d8cddad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7af98cdf-3e7a-49a7-b515-472420d1d6bb")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16623,7 +18924,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16632,6 +18933,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6023f0a9-2904-4735-8273-c745b9268dc8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fc7c834-806d-4d91-b44e-f42abc634716")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16768,12 +19095,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e96e32ab-b76a-4c58-9885-8bf15e72f1db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d878167a-50ac-40a3-85c9-5aa2b693e3de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c05b658e-1115-418f-8f09-1b86f281c2ac")
 			(effects
 				(font
 					(size 1 1)
@@ -16942,7 +19295,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CPF0402B402KE1"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16951,6 +19304,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C4122762"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9926ba6d-d3c9-4ace-a015-b10399e80af4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de2f2783-15d9-4572-8ed1-efdfac83a340")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17116,7 +19495,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "BLM18BD102SN1D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17125,6 +19504,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C78748"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eba86e5d-dc94-4a2d-ab75-0ffdaf915eee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a16e7ac-42b5-420b-afd7-26fc6b8c8d38")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17292,7 +19697,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL31B105KBHNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17301,6 +19706,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1848"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "528d29df-c0e2-4fd0-93e0-d40cc0d81af3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b081f09a-9443-41ca-b436-bf600213223e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17466,7 +19897,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL31B105KBHNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17475,6 +19906,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C1848"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd95447a-0e48-47f1-ad06-b94f774af39e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc4e38b3-a764-4ddc-bd8e-60bdc4c52958")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17640,7 +20097,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRE0750RL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17649,6 +20106,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C853312"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dc55bd1-152c-476e-9aeb-29851f537165")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b70a73d7-5579-4126-a3c3-406f09451c2a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17814,7 +20297,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17823,6 +20306,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C19666"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7beb6d3-0259-4515-aa8c-dc6a1b2dfc3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6016bf9-04c6-4732-9f18-059d6782ec0f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17972,6 +20481,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C100044"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "387ab969-c587-42fe-9033-eec673bc6b1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-070RL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c934b233-934a-4157-87bd-154325265d0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce689606-18c9-41dc-a702-3344f8c1a9c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18134,6 +20682,45 @@
 			(effects
 				(font
 					(size 0.6 0.6)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C581220"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9109b912-90b1-41d5-b664-3051bfd375d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "OP1177ARMZ-R7"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c56a7e6-7283-40ed-b37a-17137aa8f223")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a313de5a-15a0-42dd-ad91-87db65eea4fe")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18520,7 +21107,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18529,6 +21116,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15195"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e19d49a-e66a-4659-bef6-1b33d2614e12")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "360c9229-ce1e-4d4e-8eaa-8c78c0ec2d42")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18710,7 +21323,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18719,6 +21332,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bc648fd-a2ec-4360-b971-9060ae31d554")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "005e7fcc-695c-4fd6-ba16-6b117ab6e580")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18875,7 +21514,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RT0402BRD0747KL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18884,6 +21523,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C728561"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c8cd282-4a93-40cd-8744-6e49a78497d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90a5ebe2-a6f5-44da-acd1-11c4fd81080f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19033,6 +21698,45 @@
 			(effects
 				(font
 					(size 1.27 0.7)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C100044"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bd611ac-04ad-4954-9896-2808f4efcf8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-070RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e66afe0-c979-4d7b-87d7-2ccff6a9cc4c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2aaccfe0-19dd-4e10-b206-53e5a9034bef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19200,7 +21904,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "C3216X5R1V226MTJ00E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19209,6 +21913,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C342620"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a97c58da-85b1-4ff6-8815-ea05f5f7fdfa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12601126-c617-4ed4-99c9-1adfbaeba632")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19374,7 +22104,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "AR02BTC2003"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19383,6 +22113,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C317930"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c483c0ce-dcaa-44f6-8d44-f983308ec79f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Viking Tech"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "375473f4-7154-4061-917a-64d3d372d227")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19566,6 +22322,45 @@
 			(effects
 				(font
 					(size 0.6 0.6)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C498217"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00936d3b-4e53-4446-a8e5-be06affeac03")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "LT3094EMSE#PBF"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d7a3b8b-bffe-4a68-85cf-60e987b2b520")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82d4c451-e363-4c6d-b605-6e851e3cc782")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20032,7 +22827,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "AT0402BRD0730K1L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20041,6 +22836,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C850952"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19312900-ecdf-49bf-bc06-885b2d2378db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80eebfb7-7fd6-4690-a803-a4f33dfd6674")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20215,6 +23036,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C100044"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8619919-5079-492a-87ed-a02650e8a0e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-070RL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59275296-ef6d-4635-a70e-9255c6ef2f3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4baa2b23-7073-4322-9e10-dae5003b8c38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*Jumper*")
 		(path "/f120eae4-a178-4d71-a2e2-fa850d6fc8f3/d678bb8f-027d-489f-84b0-b35d12d10c97/8dafe4b9-375b-4cc3-a955-80765efba649")
 		(sheetname "/top-level/LNA/")
@@ -20377,7 +23237,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "ERA2AEB101X"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20386,6 +23246,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C445575"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29af7020-05e5-4a5e-8b76-c3e5bfb99650")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "PANASONIC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f403f769-fc47-4bde-894e-d99a2c591a13")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20573,7 +23459,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KB54PNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20582,6 +23468,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C307331"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9de0b929-7a9d-4fa5-846b-660cd280085b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f843d864-af6d-4518-860f-de153e5fa5a0")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20739,6 +23651,45 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bda0a164-14f5-4a22-8fc0-2806268ff473")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cef0fd3-5abc-4546-b18d-7519b860ff41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9651fa3-a3d9-4480-b984-2e627f69fe2c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/f120eae4-a178-4d71-a2e2-fa850d6fc8f3/d678bb8f-027d-489f-84b0-b35d12d10c97/bca7efd2-de4c-4191-a3b3-fac8120ba51b")
 		(sheetname "/top-level/LNA/")
@@ -20857,7 +23808,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20866,6 +23817,32 @@
 			(effects
 				(font
 					(size 1 0.7)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C28323"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9d64214-1442-4d0f-862d-04cb5312bd2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c75ffb78-7e50-4c24-8a15-1ae1d44fe3f5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -21027,6 +24004,45 @@
 			(effects
 				(font
 					(size 0.6 0.6)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C581220"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2456961b-aa85-4b8a-a7eb-35a1ea50ac75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "OP1177ARMZ-R7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7d4414e-7158-4fbb-926b-64983fd2fbc5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Analog Devices"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dde9073-0807-41b2-8194-45288019f408")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -34117,109 +37133,13 @@
 		(uuid "77e7e783-92fd-4048-b76a-cf443d324ecb")
 	)
 	(zone
-		(net "Net-(C8-Pad2)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30026)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 152.79 114.36) (xy 152.99 114.36) (xy 153.139343 113.993576) (xy 152.89 113.769) (xy 152.61 114.007558)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 152.897615 113.775859) (xy 153.133236 113.988076) (xy 153.13709 113.996158) (xy 153.136241 114.001185)
-				(xy 152.992969 114.352716) (xy 152.986673 114.359084) (xy 152.982134 114.36) (xy 152.797163 114.36)
-				(xy 152.78889 114.356573) (xy 152.786743 114.353622) (xy 152.614204 114.01579) (xy 152.613493 114.006863)
-				(xy 152.617033 114.001565) (xy 152.882199 113.775646) (xy 152.890717 113.77289)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-PGFB)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30038)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 161.54 85.160001) (xy 161.540001 85.46) (xy 161.74 85.51) (xy 161.941 85.31) (xy 161.74 85.11)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 161.74245 85.112919) (xy 161.744675 85.114651) (xy 161.932665 85.301706) (xy 161.936112 85.309971)
-				(xy 161.932706 85.318253) (xy 161.932664 85.318294) (xy 161.744682 85.505341) (xy 161.736401 85.508747)
-				(xy 161.733592 85.508398) (xy 161.548862 85.462215) (xy 161.541667 85.456884) (xy 161.54 85.450867)
-				(xy 161.54 85.169135) (xy 161.543427 85.160863) (xy 161.54886 85.157785) (xy 161.733594 85.111601)
-			)
-		)
-	)
-	(zone
-		(net "Net-(C8-Pad2)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30017)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 152.72 114.36) (xy 153.02 114.36) (xy 153.139343 113.993576) (xy 152.87 113.769) (xy 152.600657 113.993576)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 152.877491 113.775246) (xy 153.133257 113.988501) (xy 153.137416 113.996431) (xy 153.136889 114.00111)
-				(xy 153.022631 114.351923) (xy 153.01681 114.358728) (xy 153.011506 114.36) (xy 152.728494 114.36)
-				(xy 152.720221 114.356573) (xy 152.717369 114.351923) (xy 152.60311 114.001108) (xy 152.603806 113.992183)
-				(xy 152.606738 113.988505) (xy 152.862508 113.775246) (xy 152.871056 113.772581)
-			)
-		)
-	)
-	(zone
 		(net "+3V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30004)
+		(priority 30033)
 		(attr
 			(teardrop
-				(type track_end)
+				(type padvia)
 			)
 		)
 		(connect_pads yes
@@ -34231,20 +37151,109 @@
 		)
 		(polygon
 			(pts
-				(xy 166.356527 89.57) (xy 166.356527 89.87) (xy 166.375 89.87) (xy 166.481066 89.826066) (xy 167.033506 89.551455)
-				(xy 166.892975 89.202025) (xy 166.543545 89.061494) (xy 166.268934 89.613934) (xy 166.375 89.57)
+				(xy 164.29 85.405) (xy 164.29 85.105) (xy 164.09 85.055) (xy 163.889 85.255) (xy 164.09 85.455)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 166.553575 89.065528) (xy 166.628018 89.095466) (xy 166.888348 89.200164) (xy 166.894744 89.206429)
-				(xy 166.894836 89.206652) (xy 167.029471 89.541424) (xy 167.029379 89.550379) (xy 167.023824 89.556267)
-				(xy 166.481418 89.82589) (xy 166.480687 89.826222) (xy 166.377151 89.869109) (xy 166.372674 89.87)
-				(xy 166.368227 89.87) (xy 166.359954 89.866573) (xy 166.356527 89.8583) (xy 166.356527 89.57765)
-				(xy 166.356526 89.57765) (xy 166.297793 89.60198) (xy 166.288838 89.60198) (xy 166.282506 89.595649)
-				(xy 166.282506 89.586694) (xy 166.282838 89.585963) (xy 166.28697 89.57765) (xy 166.538733 89.071173)
-				(xy 166.545483 89.065292)
+				(xy 164.096401 85.0566) (xy 164.281139 85.102784) (xy 164.288333 85.108115) (xy 164.29 85.114135)
+				(xy 164.29 85.395864) (xy 164.286573 85.404137) (xy 164.281138 85.407215) (xy 164.096407 85.453398)
+				(xy 164.087549 85.45208) (xy 164.08532 85.450343) (xy 163.897334 85.263293) (xy 163.893887 85.255029)
+				(xy 163.897293 85.246748) (xy 164.08532 85.059656) (xy 164.093598 85.056252)
+			)
+		)
+	)
+	(zone
+		(net "Net-(C8-Pad2)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30016)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 153.02 113.18) (xy 152.72 113.18) (xy 152.600657 113.546424) (xy 152.87 113.771) (xy 153.139343 113.546424)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 153.019779 113.183427) (xy 153.022631 113.188077) (xy 153.136889 113.538889) (xy 153.136193 113.547816)
+				(xy 153.133257 113.551498) (xy 152.877493 113.764752) (xy 152.868944 113.767418) (xy 152.862507 113.764752)
+				(xy 152.606742 113.551498) (xy 152.602583 113.543568) (xy 152.603109 113.538894) (xy 152.717369 113.188076)
+				(xy 152.72319 113.181271) (xy 152.728494 113.18) (xy 153.011506 113.18)
+			)
+		)
+	)
+	(zone
+		(net "/top-level/LNA/V_{g}")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30019)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 145.06 114.36) (xy 145.36 114.36) (xy 145.49 114.007558) (xy 145.21 113.769) (xy 144.960657 113.993576)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 145.217802 113.775647) (xy 145.483785 114.002263) (xy 145.48786 114.010237) (xy 145.487174 114.015218)
+				(xy 145.362822 114.352349) (xy 145.356744 114.358925) (xy 145.351845 114.36) (xy 145.06895 114.36)
+				(xy 145.060677 114.356573) (xy 145.057658 114.351362) (xy 144.962539 114.000518) (xy 144.963681 113.991636)
+				(xy 144.965998 113.988764) (xy 145.202384 113.775858) (xy 145.210825 113.772869)
+			)
+		)
+	)
+	(zone
+		(net "-5V")
+		(layer "F.Cu")
+		(uuid "0b7b0499-8709-4966-a252-8777166513eb")
+		(hatch edge 0.5)
+		(priority 8)
+		(connect_pads yes
+			(clearance 0.2)
+		)
+		(min_thickness 0.25)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 152.220001 82.34) (xy 152.220001 85.24) (xy 153.520001 85.24) (xy 153.52 82.339999)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 153.463039 82.359684) (xy 153.508794 82.412488) (xy 153.52 82.463999) (xy 153.52 84.634207)
+				(xy 153.520001 84.634208) (xy 153.520001 85.24) (xy 152.220001 85.24) (xy 152.220001 82.463999)
+				(xy 152.239686 82.39696) (xy 152.29249 82.351205) (xy 152.343996 82.339999) (xy 153.396 82.339999)
 			)
 		)
 	)
@@ -34281,74 +37290,10 @@
 		)
 	)
 	(zone
-		(net "-5V")
-		(layer "F.Cu")
-		(uuid "0b7b0499-8709-4966-a252-8777166513eb")
-		(hatch edge 0.5)
-		(priority 8)
-		(connect_pads yes
-			(clearance 0.2)
-		)
-		(min_thickness 0.25)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 152.220001 82.34) (xy 152.220001 85.24) (xy 153.520001 85.24) (xy 153.52 82.339999)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 153.463039 82.359684) (xy 153.508794 82.412488) (xy 153.52 82.463999) (xy 153.52 84.634207)
-				(xy 153.520001 84.634208) (xy 153.520001 85.24) (xy 152.220001 85.24) (xy 152.220001 82.463999)
-				(xy 152.239686 82.39696) (xy 152.29249 82.351205) (xy 152.343996 82.339999) (xy 153.396 82.339999)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-PGFB)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30021)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 160.245 85.479999) (xy 160.245 85.179999) (xy 159.891662 85.070274) (xy 159.654 85.329999) (xy 159.891662 85.589722)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 160.197792 85.165339) (xy 160.234548 85.176753) (xy 160.238559 85.178932) (xy 160.240698 85.180711)
-				(xy 160.244574 85.186892) (xy 160.244657 85.187227) (xy 160.245 85.190041) (xy 160.245 85.469052)
-				(xy 160.244108 85.473532) (xy 160.243042 85.476104) (xy 160.238284 85.481639) (xy 160.237991 85.481816)
-				(xy 160.235411 85.482975) (xy 159.900973 85.586829) (xy 159.896434 85.587306) (xy 159.893318 85.58702)
-				(xy 159.885755 85.583267) (xy 159.662797 85.339612) (xy 159.660431 85.335707) (xy 159.65972 85.333747)
-				(xy 159.659909 85.325282) (xy 159.660438 85.324004) (xy 159.662613 85.320584) (xy 159.885081 85.077464)
-				(xy 159.888756 85.074765) (xy 159.891594 85.073439) (xy 159.900014 85.072867)
-			)
-		)
-	)
-	(zone
 		(net "+5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30034)
+		(priority 30014)
 		(attr
 			(teardrop
 				(type padvia)
@@ -34363,16 +37308,20 @@
 		)
 		(polygon
 			(pts
-				(xy 163.64 81.105001) (xy 163.64 80.805001) (xy 163.44 80.755001) (xy 163.239 80.955001) (xy 163.44 81.155001)
+				(xy 164.039999 80.030001) (xy 163.74 80.03) (xy 163.69 80.33) (xy 163.889998 80.956) (xy 164.089999 80.329996)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 163.446401 80.756601) (xy 163.631139 80.802785) (xy 163.638333 80.808116) (xy 163.64 80.814136)
-				(xy 163.64 81.095865) (xy 163.636573 81.104138) (xy 163.631138 81.107216) (xy 163.446407 81.153399)
-				(xy 163.437549 81.152081) (xy 163.43532 81.150344) (xy 163.247334 80.963294) (xy 163.243887 80.95503)
-				(xy 163.247293 80.946749) (xy 163.43532 80.759657) (xy 163.443598 80.756253)
+				(xy 164.032236 80.03089) (xy 164.034395 80.031784) (xy 164.040324 80.037243) (xy 164.040792 80.038153)
+				(xy 164.041928 80.04158) (xy 164.089304 80.325828) (xy 164.089433 80.328593) (xy 164.089238 80.331299)
+				(xy 164.088713 80.334019) (xy 163.90185 80.918899) (xy 163.899642 80.922889) (xy 163.89883 80.92385)
+				(xy 163.890873 80.927958) (xy 163.882355 80.925247) (xy 163.882233 80.925145) (xy 163.881947 80.924902)
+				(xy 163.878343 80.91952) (xy 163.828214 80.762614) (xy 163.691282 80.334015) (xy 163.690758 80.331302)
+				(xy 163.690564 80.3286) (xy 163.690693 80.325838) (xy 163.690695 80.325828) (xy 163.737987 80.042067)
+				(xy 163.739602 80.0378) (xy 163.740842 80.035814) (xy 163.747199 80.030869) (xy 163.748174 80.030557)
+				(xy 163.75174 80.03) (xy 164.02776 80.03)
 			)
 		)
 	)
@@ -34413,45 +37362,10 @@
 		)
 	)
 	(zone
-		(net "+3V")
+		(net "Net-(U1-PG)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30005)
-		(attr
-			(teardrop
-				(type track_end)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 158.849686 98.29) (xy 158.849686 97.99) (xy 158.81 97.99) (xy 158.916066 98.033934) (xy 158.656455 97.496494)
-				(xy 158.307025 97.637025) (xy 158.166494 97.986455) (xy 158.703934 98.246066) (xy 158.81 98.29)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 158.655265 97.500665) (xy 158.661211 97.506339) (xy 158.90271 98.006285) (xy 158.903223 98.015225)
-				(xy 158.897264 98.021909) (xy 158.888324 98.022422) (xy 158.887697 98.022183) (xy 158.849686 98.006437)
-				(xy 158.849686 98.2783) (xy 158.846259 98.286573) (xy 158.837986 98.29) (xy 158.812326 98.29) (xy 158.807849 98.289109)
-				(xy 158.704248 98.246196) (xy 158.703636 98.245922) (xy 158.638726 98.214567) (xy 158.176338 97.99121)
-				(xy 158.17038 97.984527) (xy 158.170572 97.976312) (xy 158.305164 97.64165) (xy 158.311429 97.635255)
-				(xy 158.311541 97.635208) (xy 158.646312 97.500573)
-			)
-		)
-	)
-	(zone
-		(net "/top-level/LNA/V_{g}")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30019)
+		(priority 30030)
 		(attr
 			(teardrop
 				(type padvia)
@@ -34466,16 +37380,116 @@
 		)
 		(polygon
 			(pts
-				(xy 145.06 114.36) (xy 145.36 114.36) (xy 145.49 114.007558) (xy 145.21 113.769) (xy 144.960657 113.993576)
+				(xy 162.440001 79.906021) (xy 162.74 79.906022) (xy 162.860001 79.64) (xy 162.590001 79.319) (xy 162.475001 79.319)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 145.217802 113.775647) (xy 145.483785 114.002263) (xy 145.48786 114.010237) (xy 145.487174 114.015218)
-				(xy 145.362822 114.352349) (xy 145.356744 114.358925) (xy 145.351845 114.36) (xy 145.06895 114.36)
-				(xy 145.060677 114.356573) (xy 145.057658 114.351362) (xy 144.962539 114.000518) (xy 144.963681 113.991636)
-				(xy 144.965998 113.988764) (xy 145.202384 113.775858) (xy 145.210825 113.772869)
+				(xy 162.592827 79.322427) (xy 162.593508 79.323169) (xy 162.855263 79.634367) (xy 162.857966 79.642904)
+				(xy 162.856974 79.646709) (xy 162.743107 79.899132) (xy 162.736581 79.905264) (xy 162.732442 79.906021)
+				(xy 162.452419 79.906021) (xy 162.444146 79.902594) (xy 162.440719 79.894321) (xy 162.44074 79.893625)
+				(xy 162.474345 79.330004) (xy 162.478258 79.321949) (xy 162.486024 79.319) (xy 162.584554 79.319)
+			)
+		)
+	)
+	(zone
+		(net "Net-(U1-SET)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30031)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 162.739999 87.675967) (xy 162.439999 87.675967) (xy 162.319999 87.94) (xy 162.589999 88.261)
+				(xy 162.695001 88.261)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 162.735637 87.679394) (xy 162.739064 87.687667) (xy 162.73903 87.688564) (xy 162.695832 88.250197)
+				(xy 162.69178 88.258183) (xy 162.684166 88.261) (xy 162.595446 88.261) (xy 162.587173 88.257573)
+				(xy 162.586492 88.256831) (xy 162.324751 87.94565) (xy 162.322048 87.937113) (xy 162.323054 87.933278)
+				(xy 162.436883 87.682826) (xy 162.443425 87.676712) (xy 162.447534 87.675967) (xy 162.727364 87.675967)
+			)
+		)
+	)
+	(zone
+		(net "Net-(U1-ILIM)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30036)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 161.54 80.760002) (xy 161.540001 81.060001) (xy 161.74 81.110001) (xy 161.941 80.910001) (xy 161.74 80.710001)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 161.74245 80.71292) (xy 161.744675 80.714652) (xy 161.932665 80.901707) (xy 161.936112 80.909972)
+				(xy 161.932706 80.918254) (xy 161.932664 80.918295) (xy 161.744682 81.105342) (xy 161.736401 81.108748)
+				(xy 161.733592 81.108399) (xy 161.548862 81.062216) (xy 161.541667 81.056885) (xy 161.54 81.050868)
+				(xy 161.54 80.769136) (xy 161.543427 80.760864) (xy 161.54886 80.757786) (xy 161.733594 80.711602)
+			)
+		)
+	)
+	(zone
+		(net "Net-(U1-PGFB)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30025)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 160.065 85.179999) (xy 160.065 85.479999) (xy 160.418338 85.569725) (xy 160.656 85.329999) (xy 160.403788 85.059999)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 160.401958 85.062839) (xy 160.409894 85.066536) (xy 160.646723 85.320068) (xy 160.649128 85.323947)
+				(xy 160.6498 85.325739) (xy 160.649587 85.334485) (xy 160.648948 85.335965) (xy 160.646515 85.339564)
+				(xy 160.424684 85.563322) (xy 160.420898 85.565875) (xy 160.417823 85.567164) (xy 160.41042 85.567714)
+				(xy 160.076077 85.482811) (xy 160.071957 85.480846) (xy 160.069861 85.479281) (xy 160.065578 85.473001)
+				(xy 160.065417 85.472414) (xy 160.065 85.469319) (xy 160.065 85.190594) (xy 160.06589 85.186119)
+				(xy 160.066222 85.185314) (xy 160.067004 85.183426) (xy 160.071542 85.178027) (xy 160.071668 85.177947)
+				(xy 160.074015 85.176804) (xy 160.394375 85.063332) (xy 160.398887 85.062678)
 			)
 		)
 	)
@@ -34522,7 +37536,71 @@
 		(net "+3V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30006)
+		(priority 30028)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 160.505 86.869999) (xy 160.804999 86.869998) (xy 160.924999 86.567447) (xy 160.654999 86.328999)
+				(xy 160.384999 86.567446)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 160.662743 86.335838) (xy 160.918836 86.562005) (xy 160.922769 86.57005) (xy 160.921967 86.575089)
+				(xy 160.807928 86.862612) (xy 160.801692 86.869039) (xy 160.797052 86.869998) (xy 160.512946 86.869998)
+				(xy 160.504673 86.866571) (xy 160.50207 86.862612) (xy 160.38803 86.575088) (xy 160.388165 86.566134)
+				(xy 160.391161 86.562004) (xy 160.647256 86.335836) (xy 160.655723 86.33293)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30012)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 159.505 84.117433) (xy 159.804999 84.117432) (xy 159.952432 83.559158) (xy 159.654998 83.516433)
+				(xy 159.357566 83.559158)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 159.952432 83.559158) (xy 159.804999 84.117432) (xy 159.505 84.117433) (xy 159.357566 83.559158)
+				(xy 159.654998 83.516433)
+			)
+		)
+	)
+	(zone
+		(net "+3V")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30005)
 		(attr
 			(teardrop
 				(type track_end)
@@ -34554,10 +37632,10 @@
 		)
 	)
 	(zone
-		(net "+5V")
+		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30029)
+		(priority 30009)
 		(attr
 			(teardrop
 				(type padvia)
@@ -34572,86 +37650,14 @@
 		)
 		(polygon
 			(pts
-				(xy 163.74 79.909999) (xy 164.039999 79.91) (xy 164.034999 79.319) (xy 163.89 79.319) (xy 163.62 79.638011)
+				(xy 160.505 83.417432) (xy 160.805 83.417432) (xy 160.952433 82.859157) (xy 160.655 82.816432) (xy 160.357567 82.859157)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 164.025542 79.319888) (xy 164.027217 79.320582) (xy 164.033532 79.326869) (xy 164.034206 79.328477)
-				(xy 164.035116 79.332901) (xy 164.039879 79.895873) (xy 164.039025 79.90036) (xy 164.038357 79.902011)
-				(xy 164.032084 79.908392) (xy 164.030492 79.909068) (xy 164.025919 79.909999) (xy 163.749952 79.909999)
-				(xy 163.745472 79.909107) (xy 163.742625 79.907927) (xy 163.736401 79.901842) (xy 163.733767 79.895873)
-				(xy 163.623893 79.646836) (xy 163.6229 79.64238) (xy 163.622828 79.639227) (xy 163.625594 79.631401)
-				(xy 163.884993 79.324913) (xy 163.888563 79.322074) (xy 163.892015 79.320296) (xy 163.89737 79.319)
-				(xy 164.02107 79.319)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-SET)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30024)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 162.489999 86.18) (xy 162.689999 86.18) (xy 162.782387 85.918268) (xy 162.589999 85.254) (xy 162.397611 85.918268)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 162.597439 85.288166) (xy 162.59745 85.288175) (xy 162.597741 85.288408) (xy 162.601666 85.294286)
-				(xy 162.780832 85.9129) (xy 162.781289 85.91649) (xy 162.781189 85.919976) (xy 162.780527 85.923535)
-				(xy 162.693528 86.169998) (xy 162.691201 86.173921) (xy 162.689258 86.176085) (xy 162.683159 86.179673)
-				(xy 162.683015 86.179706) (xy 162.680412 86.18) (xy 162.500604 86.18) (xy 162.496127 86.179109)
-				(xy 162.493438 86.177995) (xy 162.488001 86.173395) (xy 162.487924 86.173272) (xy 162.486808 86.170959)
-				(xy 162.459835 86.094547) (xy 162.399466 85.923528) (xy 162.398806 85.919975) (xy 162.398707 85.91649)
-				(xy 162.399164 85.912904) (xy 162.399166 85.9129) (xy 162.578113 85.295035) (xy 162.580207 85.290992)
-				(xy 162.580998 85.290004) (xy 162.588836 85.285681)
-			)
-		)
-	)
-	(zone
-		(net "+5V")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30037)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 164.29 81.105) (xy 164.289999 80.805001) (xy 164.09 80.755001) (xy 163.889 80.955001) (xy 164.09 81.155001)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 164.0964 80.756601) (xy 164.289999 80.805001) (xy 164.29 81.105) (xy 164.216388 81.123403) (xy 164.096407 81.153399)
-				(xy 164.087549 81.152081) (xy 164.08532 81.150344) (xy 163.897334 80.963294) (xy 163.893887 80.95503)
-				(xy 163.897293 80.946749) (xy 164.08532 80.759657) (xy 164.093598 80.756253)
+				(xy 160.952433 82.859157) (xy 160.805 83.417432) (xy 160.505 83.417432) (xy 160.357567 82.859157)
+				(xy 160.655 82.816432)
 			)
 		)
 	)
@@ -34682,177 +37688,6 @@
 			(pts
 				(xy 160.952433 82.780841) (xy 160.655 82.823566) (xy 160.357567 82.780841) (xy 160.505 82.222566)
 				(xy 160.805 82.222566)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-SET)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30013)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 162.439999 86.18) (xy 162.739999 86.18) (xy 162.789999 85.88) (xy 162.589999 85.254) (xy 162.389999 85.88)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 162.597651 85.284758) (xy 162.59806 85.285104) (xy 162.601654 85.290479) (xy 162.788713 85.875975)
-				(xy 162.789238 85.878695) (xy 162.789433 85.881401) (xy 162.789304 85.884165) (xy 162.742011 86.167926)
-				(xy 162.740397 86.172195) (xy 162.739159 86.17418) (xy 162.732808 86.179128) (xy 162.731836 86.17944)
-				(xy 162.72826 86.18) (xy 162.452237 86.18) (xy 162.44776 86.179109) (xy 162.445597 86.178213) (xy 162.439675 86.172761)
-				(xy 162.439207 86.171852) (xy 162.438068 86.168419) (xy 162.390692 85.88416) (xy 162.390563 85.881398)
-				(xy 162.390758 85.878695) (xy 162.39128 85.875986) (xy 162.578146 85.291096) (xy 162.580355 85.287106)
-				(xy 162.581173 85.286139) (xy 162.589132 85.282038)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-PGFB)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30025)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 160.065 85.179999) (xy 160.065 85.479999) (xy 160.418338 85.569725) (xy 160.656 85.329999) (xy 160.403788 85.059999)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 160.401958 85.062839) (xy 160.409894 85.066536) (xy 160.646723 85.320068) (xy 160.649128 85.323947)
-				(xy 160.6498 85.325739) (xy 160.649587 85.334485) (xy 160.648948 85.335965) (xy 160.646515 85.339564)
-				(xy 160.424684 85.563322) (xy 160.420898 85.565875) (xy 160.417823 85.567164) (xy 160.41042 85.567714)
-				(xy 160.076077 85.482811) (xy 160.071957 85.480846) (xy 160.069861 85.479281) (xy 160.065578 85.473001)
-				(xy 160.065417 85.472414) (xy 160.065 85.469319) (xy 160.065 85.190594) (xy 160.06589 85.186119)
-				(xy 160.066222 85.185314) (xy 160.067004 85.183426) (xy 160.071542 85.178027) (xy 160.071668 85.177947)
-				(xy 160.074015 85.176804) (xy 160.394375 85.063332) (xy 160.398887 85.062678)
-			)
-		)
-	)
-	(zone
-		(net "+3V")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30003)
-		(attr
-			(teardrop
-				(type track_end)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 166.356527 89.57) (xy 166.356527 89.87) (xy 166.375 89.87) (xy 166.481066 89.826066) (xy 167.033506 89.551455)
-				(xy 166.892975 89.202025) (xy 166.543545 89.061494) (xy 166.268934 89.613934) (xy 166.375 89.57)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 166.553575 89.065528) (xy 166.628018 89.095466) (xy 166.888348 89.200164) (xy 166.894744 89.206429)
-				(xy 166.894836 89.206652) (xy 167.029471 89.541424) (xy 167.029379 89.550379) (xy 167.023824 89.556267)
-				(xy 166.481418 89.82589) (xy 166.480687 89.826222) (xy 166.377151 89.869109) (xy 166.372674 89.87)
-				(xy 166.368227 89.87) (xy 166.359954 89.866573) (xy 166.356527 89.8583) (xy 166.356527 89.57765)
-				(xy 166.356526 89.57765) (xy 166.297793 89.60198) (xy 166.288838 89.60198) (xy 166.282506 89.595649)
-				(xy 166.282506 89.586694) (xy 166.282838 89.585963) (xy 166.28697 89.57765) (xy 166.538733 89.071173)
-				(xy 166.545483 89.065292)
-			)
-		)
-	)
-	(zone
-		(net "+3V")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30028)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 160.505 86.869999) (xy 160.804999 86.869998) (xy 160.924999 86.567447) (xy 160.654999 86.328999)
-				(xy 160.384999 86.567446)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 160.662743 86.335838) (xy 160.918836 86.562005) (xy 160.922769 86.57005) (xy 160.921967 86.575089)
-				(xy 160.807928 86.862612) (xy 160.801692 86.869039) (xy 160.797052 86.869998) (xy 160.512946 86.869998)
-				(xy 160.504673 86.866571) (xy 160.50207 86.862612) (xy 160.38803 86.575088) (xy 160.388165 86.566134)
-				(xy 160.391161 86.562004) (xy 160.647256 86.335836) (xy 160.655723 86.33293)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-PG)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30030)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 162.440001 79.906021) (xy 162.74 79.906022) (xy 162.860001 79.64) (xy 162.590001 79.319) (xy 162.475001 79.319)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 162.592827 79.322427) (xy 162.593508 79.323169) (xy 162.855263 79.634367) (xy 162.857966 79.642904)
-				(xy 162.856974 79.646709) (xy 162.743107 79.899132) (xy 162.736581 79.905264) (xy 162.732442 79.906021)
-				(xy 162.452419 79.906021) (xy 162.444146 79.902594) (xy 162.440719 79.894321) (xy 162.44074 79.893625)
-				(xy 162.474345 79.330004) (xy 162.478258 79.321949) (xy 162.486024 79.319) (xy 162.584554 79.319)
 			)
 		)
 	)
@@ -34919,6 +37754,42 @@
 		)
 	)
 	(zone
+		(net "Net-(U1-SET)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30024)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 162.489999 86.18) (xy 162.689999 86.18) (xy 162.782387 85.918268) (xy 162.589999 85.254) (xy 162.397611 85.918268)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 162.597439 85.288166) (xy 162.59745 85.288175) (xy 162.597741 85.288408) (xy 162.601666 85.294286)
+				(xy 162.780832 85.9129) (xy 162.781289 85.91649) (xy 162.781189 85.919976) (xy 162.780527 85.923535)
+				(xy 162.693528 86.169998) (xy 162.691201 86.173921) (xy 162.689258 86.176085) (xy 162.683159 86.179673)
+				(xy 162.683015 86.179706) (xy 162.680412 86.18) (xy 162.500604 86.18) (xy 162.496127 86.179109)
+				(xy 162.493438 86.177995) (xy 162.488001 86.173395) (xy 162.487924 86.173272) (xy 162.486808 86.170959)
+				(xy 162.459835 86.094547) (xy 162.399466 85.923528) (xy 162.398806 85.919975) (xy 162.398707 85.91649)
+				(xy 162.399164 85.912904) (xy 162.399166 85.9129) (xy 162.578113 85.295035) (xy 162.580207 85.290992)
+				(xy 162.580998 85.290004) (xy 162.588836 85.285681)
+			)
+		)
+	)
+	(zone
 		(net "+5V")
 		(layer "F.Cu")
 		(uuid "6fd94e34-a552-4886-a899-ff6429e01336")
@@ -34950,6 +37821,180 @@
 				(xy 164.236071 80.330166) (xy 164.288875 80.284411) (xy 164.34355 80.273245) (xy 166.175 80.32)
 				(xy 166.175 80.319999) (xy 166.175 80.141631) (xy 166.194685 80.074592) (xy 166.247489 80.028837)
 				(xy 166.296607 80.017654) (xy 167.863612 79.987427)
+			)
+		)
+	)
+	(zone
+		(net "+3V")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30007)
+		(attr
+			(teardrop
+				(type track_end)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 158.866254 98.25) (xy 158.866254 97.95) (xy 158.77 97.95) (xy 158.876066 97.993934) (xy 158.656455 97.496494)
+				(xy 158.307025 97.637025) (xy 158.166494 97.986455) (xy 158.663934 98.206066) (xy 158.77 98.25)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 158.654911 97.500808) (xy 158.661025 97.506846) (xy 158.856668 97.949999) (xy 158.859581 97.951897)
+				(xy 158.859485 97.952042) (xy 158.862827 97.953427) (xy 158.866254 97.9617) (xy 158.866254 97.971708)
+				(xy 158.868475 97.976738) (xy 158.868682 97.985691) (xy 158.866254 97.98872) (xy 158.866254 98.2383)
+				(xy 158.862827 98.246573) (xy 158.854554 98.25) (xy 158.772326 98.25) (xy 158.767849 98.249109)
+				(xy 158.664061 98.206118) (xy 158.663813 98.206012) (xy 158.176846 97.991025) (xy 158.170661 97.984549)
+				(xy 158.170716 97.975956) (xy 158.305164 97.64165) (xy 158.311429 97.635255) (xy 158.311541 97.635208)
+				(xy 158.645956 97.500716)
+			)
+		)
+	)
+	(zone
+		(net "+3V")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30003)
+		(attr
+			(teardrop
+				(type track_end)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 166.356527 89.57) (xy 166.356527 89.87) (xy 166.375 89.87) (xy 166.481066 89.826066) (xy 167.033506 89.551455)
+				(xy 166.892975 89.202025) (xy 166.543545 89.061494) (xy 166.268934 89.613934) (xy 166.375 89.57)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 166.553575 89.065528) (xy 166.628018 89.095466) (xy 166.888348 89.200164) (xy 166.894744 89.206429)
+				(xy 166.894836 89.206652) (xy 167.029471 89.541424) (xy 167.029379 89.550379) (xy 167.023824 89.556267)
+				(xy 166.481418 89.82589) (xy 166.480687 89.826222) (xy 166.377151 89.869109) (xy 166.372674 89.87)
+				(xy 166.368227 89.87) (xy 166.359954 89.866573) (xy 166.356527 89.8583) (xy 166.356527 89.57765)
+				(xy 166.356526 89.57765) (xy 166.297793 89.60198) (xy 166.288838 89.60198) (xy 166.282506 89.595649)
+				(xy 166.282506 89.586694) (xy 166.282838 89.585963) (xy 166.28697 89.57765) (xy 166.538733 89.071173)
+				(xy 166.545483 89.065292)
+			)
+		)
+	)
+	(zone
+		(net "Net-(U1-PG)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30015)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 162.740001 80.03) (xy 162.440001 80.03) (xy 162.390001 80.329989) (xy 162.590001 80.956) (xy 162.789999 80.33)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 162.732237 80.030889) (xy 162.734398 80.031784) (xy 162.740323 80.037238) (xy 162.740791 80.038147)
+				(xy 162.74193 80.04158) (xy 162.789304 80.325833) (xy 162.789433 80.328597) (xy 162.789238 80.331303)
+				(xy 162.788713 80.334023) (xy 162.601853 80.918899) (xy 162.599645 80.922889) (xy 162.598833 80.92385)
+				(xy 162.590876 80.927958) (xy 162.582358 80.925247) (xy 162.582236 80.925145) (xy 162.58195 80.924902)
+				(xy 162.578346 80.91952) (xy 162.391285 80.334008) (xy 162.390761 80.331297) (xy 162.390566 80.328585)
+				(xy 162.390694 80.325826) (xy 162.437989 80.042068) (xy 162.439603 80.037803) (xy 162.440843 80.035815)
+				(xy 162.447205 80.030867) (xy 162.448185 80.030553) (xy 162.451742 80.03) (xy 162.727762 80.03)
+			)
+		)
+	)
+	(zone
+		(net "+5V")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30037)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 164.29 81.105) (xy 164.289999 80.805001) (xy 164.09 80.755001) (xy 163.889 80.955001) (xy 164.09 81.155001)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 164.0964 80.756601) (xy 164.289999 80.805001) (xy 164.29 81.105) (xy 164.216388 81.123403) (xy 164.096407 81.153399)
+				(xy 164.087549 81.152081) (xy 164.08532 81.150344) (xy 163.897334 80.963294) (xy 163.893887 80.95503)
+				(xy 163.897293 80.946749) (xy 164.08532 80.759657) (xy 164.093598 80.756253)
+			)
+		)
+	)
+	(zone
+		(net "Net-(R7-Pad2)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30020)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 144.62 115.629999) (xy 144.62 115.929999) (xy 144.973338 116.039723) (xy 145.211 115.779999)
+				(xy 144.973338 115.520275)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 144.971682 115.522975) (xy 144.979243 115.526728) (xy 145.202201 115.770384) (xy 145.204566 115.774287)
+				(xy 145.205277 115.776244) (xy 145.205087 115.784721) (xy 145.204557 115.785999) (xy 145.202382 115.789415)
+				(xy 144.979921 116.032527) (xy 144.976241 116.035229) (xy 144.973405 116.036554) (xy 144.964983 116.037128)
+				(xy 144.842974 115.999239) (xy 144.630449 115.933243) (xy 144.626435 115.931061) (xy 144.624296 115.92928)
+				(xy 144.620423 115.923095) (xy 144.62034 115.922757) (xy 144.62 115.919957) (xy 144.62 115.640944)
+				(xy 144.620888 115.636472) (xy 144.621957 115.633892) (xy 144.626708 115.628361) (xy 144.627006 115.628181)
+				(xy 144.629581 115.627022) (xy 144.964027 115.523165) (xy 144.968565 115.522689)
 			)
 		)
 	)
@@ -34987,10 +38032,10 @@
 		)
 	)
 	(zone
-		(net "GND")
+		(net "+5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30012)
+		(priority 30034)
 		(attr
 			(teardrop
 				(type padvia)
@@ -35005,80 +38050,16 @@
 		)
 		(polygon
 			(pts
-				(xy 159.505 84.117433) (xy 159.804999 84.117432) (xy 159.952432 83.559158) (xy 159.654998 83.516433)
-				(xy 159.357566 83.559158)
+				(xy 163.64 81.105001) (xy 163.64 80.805001) (xy 163.44 80.755001) (xy 163.239 80.955001) (xy 163.44 81.155001)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 159.952432 83.559158) (xy 159.804999 84.117432) (xy 159.505 84.117433) (xy 159.357566 83.559158)
-				(xy 159.654998 83.516433)
-			)
-		)
-	)
-	(zone
-		(net "/top-level/LNA/V_{g}")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30018)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 145.38 113.18) (xy 145.08 113.18) (xy 144.960657 113.546424) (xy 145.23 113.771) (xy 145.499343 113.546424)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 145.379779 113.183427) (xy 145.382631 113.188077) (xy 145.496889 113.538889) (xy 145.496193 113.547816)
-				(xy 145.493257 113.551498) (xy 145.237493 113.764752) (xy 145.228944 113.767418) (xy 145.222507 113.764752)
-				(xy 144.966742 113.551498) (xy 144.962583 113.543568) (xy 144.963109 113.538894) (xy 145.077369 113.188076)
-				(xy 145.08319 113.181271) (xy 145.088494 113.18) (xy 145.371506 113.18)
-			)
-		)
-	)
-	(zone
-		(net "+3V")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30001)
-		(attr
-			(teardrop
-				(type track_end)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 166.468004 89.820872) (xy 166.255872 90.033004) (xy 166.543545 90.598506) (xy 166.892975 90.457975)
-				(xy 167.033506 90.108545)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 166.475573 89.824722) (xy 167.023959 90.103688) (xy 167.029779 90.110493) (xy 167.029509 90.118482)
-				(xy 166.894836 90.453347) (xy 166.88857 90.459744) (xy 166.888347 90.459836) (xy 166.553482 90.594509)
-				(xy 166.544527 90.594417) (xy 166.538688 90.588959) (xy 166.259723 90.040575) (xy 166.259026 90.031647)
-				(xy 166.261876 90.026999) (xy 166.461998 89.826877) (xy 166.47027 89.823451)
+				(xy 163.446401 80.756601) (xy 163.631139 80.802785) (xy 163.638333 80.808116) (xy 163.64 80.814136)
+				(xy 163.64 81.095865) (xy 163.636573 81.104138) (xy 163.631138 81.107216) (xy 163.446407 81.153399)
+				(xy 163.437549 81.152081) (xy 163.43532 81.150344) (xy 163.247334 80.963294) (xy 163.243887 80.95503)
+				(xy 163.247293 80.946749) (xy 163.43532 80.759657) (xy 163.443598 80.756253)
 			)
 		)
 	)
@@ -35111,42 +38092,6 @@
 				(xy 133.013171 88.888039) (xy 132.960367 88.933794) (xy 132.908856 88.945) (xy 132.081858 88.945)
 				(xy 132.014819 88.925315) (xy 131.969064 88.872511) (xy 131.957858 88.821) (xy 131.957858 82.5265)
 				(xy 131.977543 82.459461) (xy 132.030347 82.413706) (xy 132.081858 82.4025) (xy 133.032857 82.4025)
-			)
-		)
-	)
-	(zone
-		(net "+3V")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30007)
-		(attr
-			(teardrop
-				(type track_end)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 158.866254 98.25) (xy 158.866254 97.95) (xy 158.77 97.95) (xy 158.876066 97.993934) (xy 158.656455 97.496494)
-				(xy 158.307025 97.637025) (xy 158.166494 97.986455) (xy 158.663934 98.206066) (xy 158.77 98.25)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 158.654911 97.500808) (xy 158.661025 97.506846) (xy 158.856668 97.949999) (xy 158.859581 97.951897)
-				(xy 158.859485 97.952042) (xy 158.862827 97.953427) (xy 158.866254 97.9617) (xy 158.866254 97.971708)
-				(xy 158.868475 97.976738) (xy 158.868682 97.985691) (xy 158.866254 97.98872) (xy 158.866254 98.2383)
-				(xy 158.862827 98.246573) (xy 158.854554 98.25) (xy 158.772326 98.25) (xy 158.767849 98.249109)
-				(xy 158.664061 98.206118) (xy 158.663813 98.206012) (xy 158.176846 97.991025) (xy 158.170661 97.984549)
-				(xy 158.170716 97.975956) (xy 158.305164 97.64165) (xy 158.311429 97.635255) (xy 158.311541 97.635208)
-				(xy 158.645956 97.500716)
 			)
 		)
 	)
@@ -35189,42 +38134,6 @@
 		)
 	)
 	(zone
-		(net "Net-(R7-Pad2)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30020)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 144.62 115.629999) (xy 144.62 115.929999) (xy 144.973338 116.039723) (xy 145.211 115.779999)
-				(xy 144.973338 115.520275)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 144.971682 115.522975) (xy 144.979243 115.526728) (xy 145.202201 115.770384) (xy 145.204566 115.774287)
-				(xy 145.205277 115.776244) (xy 145.205087 115.784721) (xy 145.204557 115.785999) (xy 145.202382 115.789415)
-				(xy 144.979921 116.032527) (xy 144.976241 116.035229) (xy 144.973405 116.036554) (xy 144.964983 116.037128)
-				(xy 144.842974 115.999239) (xy 144.630449 115.933243) (xy 144.626435 115.931061) (xy 144.624296 115.92928)
-				(xy 144.620423 115.923095) (xy 144.62034 115.922757) (xy 144.62 115.919957) (xy 144.62 115.640944)
-				(xy 144.620888 115.636472) (xy 144.621957 115.633892) (xy 144.626708 115.628361) (xy 144.627006 115.628181)
-				(xy 144.629581 115.627022) (xy 144.964027 115.523165) (xy 144.968565 115.522689)
-			)
-		)
-	)
-	(zone
 		(net "GND")
 		(layer "F.Cu")
 		(hatch none 0.1)
@@ -35255,10 +38164,10 @@
 		)
 	)
 	(zone
-		(net "+3V")
+		(net "Net-(U1-SET)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30033)
+		(priority 30013)
 		(attr
 			(teardrop
 				(type padvia)
@@ -35273,27 +38182,30 @@
 		)
 		(polygon
 			(pts
-				(xy 164.29 85.405) (xy 164.29 85.105) (xy 164.09 85.055) (xy 163.889 85.255) (xy 164.09 85.455)
+				(xy 162.439999 86.18) (xy 162.739999 86.18) (xy 162.789999 85.88) (xy 162.589999 85.254) (xy 162.389999 85.88)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 164.096401 85.0566) (xy 164.281139 85.102784) (xy 164.288333 85.108115) (xy 164.29 85.114135)
-				(xy 164.29 85.395864) (xy 164.286573 85.404137) (xy 164.281138 85.407215) (xy 164.096407 85.453398)
-				(xy 164.087549 85.45208) (xy 164.08532 85.450343) (xy 163.897334 85.263293) (xy 163.893887 85.255029)
-				(xy 163.897293 85.246748) (xy 164.08532 85.059656) (xy 164.093598 85.056252)
+				(xy 162.597651 85.284758) (xy 162.59806 85.285104) (xy 162.601654 85.290479) (xy 162.788713 85.875975)
+				(xy 162.789238 85.878695) (xy 162.789433 85.881401) (xy 162.789304 85.884165) (xy 162.742011 86.167926)
+				(xy 162.740397 86.172195) (xy 162.739159 86.17418) (xy 162.732808 86.179128) (xy 162.731836 86.17944)
+				(xy 162.72826 86.18) (xy 162.452237 86.18) (xy 162.44776 86.179109) (xy 162.445597 86.178213) (xy 162.439675 86.172761)
+				(xy 162.439207 86.171852) (xy 162.438068 86.168419) (xy 162.390692 85.88416) (xy 162.390563 85.881398)
+				(xy 162.390758 85.878695) (xy 162.39128 85.875986) (xy 162.578146 85.291096) (xy 162.580355 85.287106)
+				(xy 162.581173 85.286139) (xy 162.589132 85.282038)
 			)
 		)
 	)
 	(zone
-		(net "+3V")
+		(net "Net-(U1-ILIM)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30002)
+		(priority 30023)
 		(attr
 			(teardrop
-				(type track_end)
+				(type padvia)
 			)
 		)
 		(connect_pads yes
@@ -35305,17 +38217,52 @@
 		)
 		(polygon
 			(pts
-				(xy 166.468004 89.820872) (xy 166.255872 90.033004) (xy 166.543545 90.598506) (xy 166.892975 90.457975)
-				(xy 167.033506 90.108545)
+				(xy 161.245 81.060001) (xy 161.244999 80.760002) (xy 160.891662 80.650277) (xy 160.654 80.910002)
+				(xy 160.891662 81.169725)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 166.475573 89.824722) (xy 167.023959 90.103688) (xy 167.029779 90.110493) (xy 167.029509 90.118482)
-				(xy 166.894836 90.453347) (xy 166.88857 90.459744) (xy 166.888347 90.459836) (xy 166.553482 90.594509)
-				(xy 166.544527 90.594417) (xy 166.538688 90.588959) (xy 166.259723 90.040575) (xy 166.259026 90.031647)
-				(xy 166.261876 90.026999) (xy 166.461998 89.826877) (xy 166.47027 89.823451)
+				(xy 160.898748 80.652477) (xy 161.236769 80.757446) (xy 161.243654 80.763173) (xy 161.244999 80.76862)
+				(xy 161.244999 81.051382) (xy 161.241572 81.059655) (xy 161.236769 81.062556) (xy 160.898751 81.167523)
+				(xy 160.889834 81.166703) (xy 160.886649 81.164247) (xy 160.661227 80.917899) (xy 160.65817 80.909483)
+				(xy 160.661226 80.902104) (xy 160.886651 80.655752) (xy 160.894763 80.651963)
+			)
+		)
+	)
+	(zone
+		(net "Net-(U1-PGFB)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30021)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 160.245 85.479999) (xy 160.245 85.179999) (xy 159.891662 85.070274) (xy 159.654 85.329999) (xy 159.891662 85.589722)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 160.197792 85.165339) (xy 160.234548 85.176753) (xy 160.238559 85.178932) (xy 160.240698 85.180711)
+				(xy 160.244574 85.186892) (xy 160.244657 85.187227) (xy 160.245 85.190041) (xy 160.245 85.469052)
+				(xy 160.244108 85.473532) (xy 160.243042 85.476104) (xy 160.238284 85.481639) (xy 160.237991 85.481816)
+				(xy 160.235411 85.482975) (xy 159.900973 85.586829) (xy 159.896434 85.587306) (xy 159.893318 85.58702)
+				(xy 159.885755 85.583267) (xy 159.662797 85.339612) (xy 159.660431 85.335707) (xy 159.65972 85.333747)
+				(xy 159.659909 85.325282) (xy 159.660438 85.324004) (xy 159.662613 85.320584) (xy 159.885081 85.077464)
+				(xy 159.888756 85.074765) (xy 159.891594 85.073439) (xy 159.900014 85.072867)
 			)
 		)
 	)
@@ -35390,7 +38337,7 @@
 		(net "Net-(C8-Pad2)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30016)
+		(priority 30017)
 		(attr
 			(teardrop
 				(type padvia)
@@ -35405,16 +38352,81 @@
 		)
 		(polygon
 			(pts
-				(xy 153.02 113.18) (xy 152.72 113.18) (xy 152.600657 113.546424) (xy 152.87 113.771) (xy 153.139343 113.546424)
+				(xy 152.72 114.36) (xy 153.02 114.36) (xy 153.139343 113.993576) (xy 152.87 113.769) (xy 152.600657 113.993576)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 153.019779 113.183427) (xy 153.022631 113.188077) (xy 153.136889 113.538889) (xy 153.136193 113.547816)
-				(xy 153.133257 113.551498) (xy 152.877493 113.764752) (xy 152.868944 113.767418) (xy 152.862507 113.764752)
-				(xy 152.606742 113.551498) (xy 152.602583 113.543568) (xy 152.603109 113.538894) (xy 152.717369 113.188076)
-				(xy 152.72319 113.181271) (xy 152.728494 113.18) (xy 153.011506 113.18)
+				(xy 152.877491 113.775246) (xy 153.133257 113.988501) (xy 153.137416 113.996431) (xy 153.136889 114.00111)
+				(xy 153.022631 114.351923) (xy 153.01681 114.358728) (xy 153.011506 114.36) (xy 152.728494 114.36)
+				(xy 152.720221 114.356573) (xy 152.717369 114.351923) (xy 152.60311 114.001108) (xy 152.603806 113.992183)
+				(xy 152.606738 113.988505) (xy 152.862508 113.775246) (xy 152.871056 113.772581)
+			)
+		)
+	)
+	(zone
+		(net "+3V")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30001)
+		(attr
+			(teardrop
+				(type track_end)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 166.468004 89.820872) (xy 166.255872 90.033004) (xy 166.543545 90.598506) (xy 166.892975 90.457975)
+				(xy 167.033506 90.108545)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 166.475573 89.824722) (xy 167.023959 90.103688) (xy 167.029779 90.110493) (xy 167.029509 90.118482)
+				(xy 166.894836 90.453347) (xy 166.88857 90.459744) (xy 166.888347 90.459836) (xy 166.553482 90.594509)
+				(xy 166.544527 90.594417) (xy 166.538688 90.588959) (xy 166.259723 90.040575) (xy 166.259026 90.031647)
+				(xy 166.261876 90.026999) (xy 166.461998 89.826877) (xy 166.47027 89.823451)
+			)
+		)
+	)
+	(zone
+		(net "/top-level/LNA/V_{g}")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30018)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 145.38 113.18) (xy 145.08 113.18) (xy 144.960657 113.546424) (xy 145.23 113.771) (xy 145.499343 113.546424)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 145.379779 113.183427) (xy 145.382631 113.188077) (xy 145.496889 113.538889) (xy 145.496193 113.547816)
+				(xy 145.493257 113.551498) (xy 145.237493 113.764752) (xy 145.228944 113.767418) (xy 145.222507 113.764752)
+				(xy 144.966742 113.551498) (xy 144.962583 113.543568) (xy 144.963109 113.538894) (xy 145.077369 113.188076)
+				(xy 145.08319 113.181271) (xy 145.088494 113.18) (xy 145.371506 113.18)
 			)
 		)
 	)
@@ -35445,6 +38457,41 @@
 				(xy 148.952579 81.873407) (xy 148.981832 81.8755) (xy 151.290001 81.8755) (xy 151.290002 82.170001)
 				(xy 151.640001 82.17) (xy 151.64 84.170001) (xy 151.290001 84.17) (xy 151.290001 84.37) (xy 148.790001 84.37)
 				(xy 148.790001 81.87) (xy 148.928889 81.87)
+			)
+		)
+	)
+	(zone
+		(net "+5V")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30029)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 163.74 79.909999) (xy 164.039999 79.91) (xy 164.034999 79.319) (xy 163.89 79.319) (xy 163.62 79.638011)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 164.025542 79.319888) (xy 164.027217 79.320582) (xy 164.033532 79.326869) (xy 164.034206 79.328477)
+				(xy 164.035116 79.332901) (xy 164.039879 79.895873) (xy 164.039025 79.90036) (xy 164.038357 79.902011)
+				(xy 164.032084 79.908392) (xy 164.030492 79.909068) (xy 164.025919 79.909999) (xy 163.749952 79.909999)
+				(xy 163.745472 79.909107) (xy 163.742625 79.907927) (xy 163.736401 79.901842) (xy 163.733767 79.895873)
+				(xy 163.623893 79.646836) (xy 163.6229 79.64238) (xy 163.622828 79.639227) (xy 163.625594 79.631401)
+				(xy 163.884993 79.324913) (xy 163.888563 79.322074) (xy 163.892015 79.320296) (xy 163.89737 79.319)
+				(xy 164.02107 79.319)
 			)
 		)
 	)
@@ -35481,137 +38528,6 @@
 		)
 	)
 	(zone
-		(net "Net-(U1-ILIM)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30036)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 161.54 80.760002) (xy 161.540001 81.060001) (xy 161.74 81.110001) (xy 161.941 80.910001) (xy 161.74 80.710001)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 161.74245 80.71292) (xy 161.744675 80.714652) (xy 161.932665 80.901707) (xy 161.936112 80.909972)
-				(xy 161.932706 80.918254) (xy 161.932664 80.918295) (xy 161.744682 81.105342) (xy 161.736401 81.108748)
-				(xy 161.733592 81.108399) (xy 161.548862 81.062216) (xy 161.541667 81.056885) (xy 161.54 81.050868)
-				(xy 161.54 80.769136) (xy 161.543427 80.760864) (xy 161.54886 80.757786) (xy 161.733594 80.711602)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-SET)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30032)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 162.689999 87.675967) (xy 162.489999 87.675967) (xy 162.319999 87.94) (xy 162.589999 88.261)
-				(xy 162.695001 88.075)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 162.686718 87.679394) (xy 162.690144 87.68752) (xy 162.694961 88.071845) (xy 162.693451 88.077744)
-				(xy 162.598288 88.246316) (xy 162.591236 88.251836) (xy 162.582347 88.250753) (xy 162.579145 88.248095)
-				(xy 162.325555 87.946606) (xy 162.322852 87.938069) (xy 162.324671 87.932743) (xy 162.486544 87.681332)
-				(xy 162.493904 87.676232) (xy 162.496381 87.675967) (xy 162.678445 87.675967)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-ILIM)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30023)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 161.245 81.060001) (xy 161.244999 80.760002) (xy 160.891662 80.650277) (xy 160.654 80.910002)
-				(xy 160.891662 81.169725)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 160.898748 80.652477) (xy 161.236769 80.757446) (xy 161.243654 80.763173) (xy 161.244999 80.76862)
-				(xy 161.244999 81.051382) (xy 161.241572 81.059655) (xy 161.236769 81.062556) (xy 160.898751 81.167523)
-				(xy 160.889834 81.166703) (xy 160.886649 81.164247) (xy 160.661227 80.917899) (xy 160.65817 80.909483)
-				(xy 160.661226 80.902104) (xy 160.886651 80.655752) (xy 160.894763 80.651963)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-SET)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30031)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 162.739999 87.675967) (xy 162.439999 87.675967) (xy 162.319999 87.94) (xy 162.589999 88.261)
-				(xy 162.695001 88.261)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 162.735637 87.679394) (xy 162.739064 87.687667) (xy 162.73903 87.688564) (xy 162.695832 88.250197)
-				(xy 162.69178 88.258183) (xy 162.684166 88.261) (xy 162.595446 88.261) (xy 162.587173 88.257573)
-				(xy 162.586492 88.256831) (xy 162.324751 87.94565) (xy 162.322048 87.937113) (xy 162.323054 87.933278)
-				(xy 162.436883 87.682826) (xy 162.443425 87.676712) (xy 162.447534 87.675967) (xy 162.727364 87.675967)
-			)
-		)
-	)
-	(zone
 		(net "+5V")
 		(layer "F.Cu")
 		(hatch none 0.1)
@@ -35640,6 +38556,75 @@
 				(xy 163.882706 80.963254) (xy 163.882664 80.963295) (xy 163.694682 81.150342) (xy 163.686401 81.153748)
 				(xy 163.683592 81.153399) (xy 163.498862 81.107216) (xy 163.491667 81.101885) (xy 163.49 81.095865)
 				(xy 163.49 80.814136) (xy 163.493427 80.805863) (xy 163.49886 80.802785) (xy 163.683594 80.756602)
+			)
+		)
+	)
+	(zone
+		(net "+3V")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30002)
+		(attr
+			(teardrop
+				(type track_end)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 166.468004 89.820872) (xy 166.255872 90.033004) (xy 166.543545 90.598506) (xy 166.892975 90.457975)
+				(xy 167.033506 90.108545)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 166.475573 89.824722) (xy 167.023959 90.103688) (xy 167.029779 90.110493) (xy 167.029509 90.118482)
+				(xy 166.894836 90.453347) (xy 166.88857 90.459744) (xy 166.888347 90.459836) (xy 166.553482 90.594509)
+				(xy 166.544527 90.594417) (xy 166.538688 90.588959) (xy 166.259723 90.040575) (xy 166.259026 90.031647)
+				(xy 166.261876 90.026999) (xy 166.461998 89.826877) (xy 166.47027 89.823451)
+			)
+		)
+	)
+	(zone
+		(net "+3V")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30008)
+		(attr
+			(teardrop
+				(type track_end)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 158.866254 98.25) (xy 158.866254 97.95) (xy 158.77 97.95) (xy 158.876066 97.993934) (xy 158.656455 97.496494)
+				(xy 158.307025 97.637025) (xy 158.166494 97.986455) (xy 158.663934 98.206066) (xy 158.77 98.25)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 158.654911 97.500808) (xy 158.661025 97.506846) (xy 158.856668 97.949999) (xy 158.859581 97.951897)
+				(xy 158.859485 97.952042) (xy 158.862827 97.953427) (xy 158.866254 97.9617) (xy 158.866254 97.971708)
+				(xy 158.868475 97.976738) (xy 158.868682 97.985691) (xy 158.866254 97.98872) (xy 158.866254 98.2383)
+				(xy 158.862827 98.246573) (xy 158.854554 98.25) (xy 158.772326 98.25) (xy 158.767849 98.249109)
+				(xy 158.664061 98.206118) (xy 158.663813 98.206012) (xy 158.176846 97.991025) (xy 158.170661 97.984549)
+				(xy 158.170716 97.975956) (xy 158.305164 97.64165) (xy 158.311429 97.635255) (xy 158.311541 97.635208)
+				(xy 158.645956 97.500716)
 			)
 		)
 	)
@@ -35678,10 +38663,10 @@
 		)
 	)
 	(zone
-		(net "+5V")
+		(net "Net-(U1-SET)")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30014)
+		(priority 30032)
 		(attr
 			(teardrop
 				(type padvia)
@@ -35696,85 +38681,17 @@
 		)
 		(polygon
 			(pts
-				(xy 164.039999 80.030001) (xy 163.74 80.03) (xy 163.69 80.33) (xy 163.889998 80.956) (xy 164.089999 80.329996)
+				(xy 162.689999 87.675967) (xy 162.489999 87.675967) (xy 162.319999 87.94) (xy 162.589999 88.261)
+				(xy 162.695001 88.075)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 164.032236 80.03089) (xy 164.034395 80.031784) (xy 164.040324 80.037243) (xy 164.040792 80.038153)
-				(xy 164.041928 80.04158) (xy 164.089304 80.325828) (xy 164.089433 80.328593) (xy 164.089238 80.331299)
-				(xy 164.088713 80.334019) (xy 163.90185 80.918899) (xy 163.899642 80.922889) (xy 163.89883 80.92385)
-				(xy 163.890873 80.927958) (xy 163.882355 80.925247) (xy 163.882233 80.925145) (xy 163.881947 80.924902)
-				(xy 163.878343 80.91952) (xy 163.828214 80.762614) (xy 163.691282 80.334015) (xy 163.690758 80.331302)
-				(xy 163.690564 80.3286) (xy 163.690693 80.325838) (xy 163.690695 80.325828) (xy 163.737987 80.042067)
-				(xy 163.739602 80.0378) (xy 163.740842 80.035814) (xy 163.747199 80.030869) (xy 163.748174 80.030557)
-				(xy 163.75174 80.03) (xy 164.02776 80.03)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30009)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 160.505 83.417432) (xy 160.805 83.417432) (xy 160.952433 82.859157) (xy 160.655 82.816432) (xy 160.357567 82.859157)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 160.952433 82.859157) (xy 160.805 83.417432) (xy 160.505 83.417432) (xy 160.357567 82.859157)
-				(xy 160.655 82.816432)
-			)
-		)
-	)
-	(zone
-		(net "Net-(U1-PG)")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30015)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 162.740001 80.03) (xy 162.440001 80.03) (xy 162.390001 80.329989) (xy 162.590001 80.956) (xy 162.789999 80.33)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 162.732237 80.030889) (xy 162.734398 80.031784) (xy 162.740323 80.037238) (xy 162.740791 80.038147)
-				(xy 162.74193 80.04158) (xy 162.789304 80.325833) (xy 162.789433 80.328597) (xy 162.789238 80.331303)
-				(xy 162.788713 80.334023) (xy 162.601853 80.918899) (xy 162.599645 80.922889) (xy 162.598833 80.92385)
-				(xy 162.590876 80.927958) (xy 162.582358 80.925247) (xy 162.582236 80.925145) (xy 162.58195 80.924902)
-				(xy 162.578346 80.91952) (xy 162.391285 80.334008) (xy 162.390761 80.331297) (xy 162.390566 80.328585)
-				(xy 162.390694 80.325826) (xy 162.437989 80.042068) (xy 162.439603 80.037803) (xy 162.440843 80.035815)
-				(xy 162.447205 80.030867) (xy 162.448185 80.030553) (xy 162.451742 80.03) (xy 162.727762 80.03)
+				(xy 162.686718 87.679394) (xy 162.690144 87.68752) (xy 162.694961 88.071845) (xy 162.693451 88.077744)
+				(xy 162.598288 88.246316) (xy 162.591236 88.251836) (xy 162.582347 88.250753) (xy 162.579145 88.248095)
+				(xy 162.325555 87.946606) (xy 162.322852 87.938069) (xy 162.324671 87.932743) (xy 162.486544 87.681332)
+				(xy 162.493904 87.676232) (xy 162.496381 87.675967) (xy 162.678445 87.675967)
 			)
 		)
 	)
@@ -35815,7 +38732,7 @@
 		(net "+3V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30008)
+		(priority 30004)
 		(attr
 			(teardrop
 				(type track_end)
@@ -35830,20 +38747,119 @@
 		)
 		(polygon
 			(pts
-				(xy 158.866254 98.25) (xy 158.866254 97.95) (xy 158.77 97.95) (xy 158.876066 97.993934) (xy 158.656455 97.496494)
-				(xy 158.307025 97.637025) (xy 158.166494 97.986455) (xy 158.663934 98.206066) (xy 158.77 98.25)
+				(xy 166.356527 89.57) (xy 166.356527 89.87) (xy 166.375 89.87) (xy 166.481066 89.826066) (xy 167.033506 89.551455)
+				(xy 166.892975 89.202025) (xy 166.543545 89.061494) (xy 166.268934 89.613934) (xy 166.375 89.57)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 158.654911 97.500808) (xy 158.661025 97.506846) (xy 158.856668 97.949999) (xy 158.859581 97.951897)
-				(xy 158.859485 97.952042) (xy 158.862827 97.953427) (xy 158.866254 97.9617) (xy 158.866254 97.971708)
-				(xy 158.868475 97.976738) (xy 158.868682 97.985691) (xy 158.866254 97.98872) (xy 158.866254 98.2383)
-				(xy 158.862827 98.246573) (xy 158.854554 98.25) (xy 158.772326 98.25) (xy 158.767849 98.249109)
-				(xy 158.664061 98.206118) (xy 158.663813 98.206012) (xy 158.176846 97.991025) (xy 158.170661 97.984549)
-				(xy 158.170716 97.975956) (xy 158.305164 97.64165) (xy 158.311429 97.635255) (xy 158.311541 97.635208)
-				(xy 158.645956 97.500716)
+				(xy 166.553575 89.065528) (xy 166.628018 89.095466) (xy 166.888348 89.200164) (xy 166.894744 89.206429)
+				(xy 166.894836 89.206652) (xy 167.029471 89.541424) (xy 167.029379 89.550379) (xy 167.023824 89.556267)
+				(xy 166.481418 89.82589) (xy 166.480687 89.826222) (xy 166.377151 89.869109) (xy 166.372674 89.87)
+				(xy 166.368227 89.87) (xy 166.359954 89.866573) (xy 166.356527 89.8583) (xy 166.356527 89.57765)
+				(xy 166.356526 89.57765) (xy 166.297793 89.60198) (xy 166.288838 89.60198) (xy 166.282506 89.595649)
+				(xy 166.282506 89.586694) (xy 166.282838 89.585963) (xy 166.28697 89.57765) (xy 166.538733 89.071173)
+				(xy 166.545483 89.065292)
+			)
+		)
+	)
+	(zone
+		(net "+3V")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30006)
+		(attr
+			(teardrop
+				(type track_end)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 158.849686 98.29) (xy 158.849686 97.99) (xy 158.81 97.99) (xy 158.916066 98.033934) (xy 158.656455 97.496494)
+				(xy 158.307025 97.637025) (xy 158.166494 97.986455) (xy 158.703934 98.246066) (xy 158.81 98.29)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 158.655265 97.500665) (xy 158.661211 97.506339) (xy 158.90271 98.006285) (xy 158.903223 98.015225)
+				(xy 158.897264 98.021909) (xy 158.888324 98.022422) (xy 158.887697 98.022183) (xy 158.849686 98.006437)
+				(xy 158.849686 98.2783) (xy 158.846259 98.286573) (xy 158.837986 98.29) (xy 158.812326 98.29) (xy 158.807849 98.289109)
+				(xy 158.704248 98.246196) (xy 158.703636 98.245922) (xy 158.638726 98.214567) (xy 158.176338 97.99121)
+				(xy 158.17038 97.984527) (xy 158.170572 97.976312) (xy 158.305164 97.64165) (xy 158.311429 97.635255)
+				(xy 158.311541 97.635208) (xy 158.646312 97.500573)
+			)
+		)
+	)
+	(zone
+		(net "Net-(U1-PGFB)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30038)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 161.54 85.160001) (xy 161.540001 85.46) (xy 161.74 85.51) (xy 161.941 85.31) (xy 161.74 85.11)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 161.74245 85.112919) (xy 161.744675 85.114651) (xy 161.932665 85.301706) (xy 161.936112 85.309971)
+				(xy 161.932706 85.318253) (xy 161.932664 85.318294) (xy 161.744682 85.505341) (xy 161.736401 85.508747)
+				(xy 161.733592 85.508398) (xy 161.548862 85.462215) (xy 161.541667 85.456884) (xy 161.54 85.450867)
+				(xy 161.54 85.169135) (xy 161.543427 85.160863) (xy 161.54886 85.157785) (xy 161.733594 85.111601)
+			)
+		)
+	)
+	(zone
+		(net "Net-(C8-Pad2)")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30026)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 152.79 114.36) (xy 152.99 114.36) (xy 153.139343 113.993576) (xy 152.89 113.769) (xy 152.61 114.007558)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 152.897615 113.775859) (xy 153.133236 113.988076) (xy 153.13709 113.996158) (xy 153.136241 114.001185)
+				(xy 152.992969 114.352716) (xy 152.986673 114.359084) (xy 152.982134 114.36) (xy 152.797163 114.36)
+				(xy 152.78889 114.356573) (xy 152.786743 114.353622) (xy 152.614204 114.01579) (xy 152.613493 114.006863)
+				(xy 152.617033 114.001565) (xy 152.882199 113.775646) (xy 152.890717 113.77289)
 			)
 		)
 	)

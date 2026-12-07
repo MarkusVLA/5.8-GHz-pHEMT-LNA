@@ -3467,13 +3467,13 @@
 		(uuid "04f87a95-8ee3-461c-9d70-ebaca81f4466")
 	)
 	(junction
-		(at 207.01 25.4)
+		(at 205.74 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d2b82da-0305-4abc-93ba-27eb600a2740")
 	)
 	(junction
-		(at 207.01 49.53)
+		(at 205.74 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1500f11e-967e-4c58-bf49-4a9ac5b63103")
@@ -3503,19 +3503,19 @@
 		(uuid "29a4385d-62f1-4027-bf7d-c2ba9f975f03")
 	)
 	(junction
-		(at 233.68 40.64)
+		(at 232.41 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29ef8483-ebfd-4807-9c57-939bebe0f29a")
 	)
 	(junction
-		(at 246.38 25.4)
+		(at 245.11 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30e03c13-a50f-41f1-b202-05418ae49a61")
 	)
 	(junction
-		(at 246.38 40.64)
+		(at 245.11 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3448fb74-8e8c-4ddb-b47a-9eea35d73c26")
@@ -3557,7 +3557,7 @@
 		(uuid "498562d5-5b7d-4c89-81f6-96561bfe46d3")
 	)
 	(junction
-		(at 172.72 78.74)
+		(at 173.99 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "53005d92-6be9-4a99-90a2-710842380c31")
@@ -3575,7 +3575,7 @@
 		(uuid "5ddc5651-e40a-4efc-89bb-004c889c3679")
 	)
 	(junction
-		(at 257.81 25.4)
+		(at 256.54 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60cc394a-2544-4df0-bfe0-a247e1314f36")
@@ -3629,7 +3629,7 @@
 		(uuid "7dec1978-e13a-4679-b01d-b68695b9d87e")
 	)
 	(junction
-		(at 222.25 25.4)
+		(at 220.98 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "82a92c9f-ff9c-4d73-9290-bbe0eb70973a")
@@ -3695,7 +3695,7 @@
 		(uuid "be5acf2a-5185-4d51-89a7-df9731893cc1")
 	)
 	(junction
-		(at 133.35 78.74)
+		(at 132.08 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bed05a8b-56c7-48ff-92ad-391dae3123f5")
@@ -3713,13 +3713,13 @@
 		(uuid "cbf55d18-ad5b-4c3c-a2ba-aca34e3f7405")
 	)
 	(junction
-		(at 222.25 40.64)
+		(at 220.98 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cde1a94e-1a44-4ae5-b5a1-06c6c1f6f069")
 	)
 	(junction
-		(at 133.35 55.88)
+		(at 132.08 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df1043bc-2db9-4673-ae3a-4e0089599f4b")
@@ -3731,7 +3731,7 @@
 		(uuid "e6ccbbb7-213c-4cbe-a4a9-8bcf22576187")
 	)
 	(junction
-		(at 233.68 25.4)
+		(at 232.41 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e9620d34-6ffe-4599-b55b-dd107d013089")
@@ -3830,7 +3830,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 40.64) (xy 222.25 41.91)
+			(xy 220.98 40.64) (xy 220.98 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3920,16 +3920,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 78.74) (xy 207.01 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f543883-84d5-416f-be91-53035d0608aa")
-	)
-	(wire
-		(pts
 			(xy 24.13 38.1) (xy 46.99 38.1)
 		)
 		(stroke
@@ -3940,7 +3930,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 25.4) (xy 236.22 25.4)
+			(xy 232.41 25.4) (xy 234.95 25.4)
 		)
 		(stroke
 			(width 0)
@@ -3990,7 +3980,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 41.91) (xy 207.01 49.53)
+			(xy 205.74 41.91) (xy 205.74 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4040,7 +4030,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 40.64) (xy 233.68 40.64)
+			(xy 220.98 40.64) (xy 232.41 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4080,7 +4070,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 54.61) (xy 172.72 78.74)
+			(xy 173.99 54.61) (xy 173.99 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4180,7 +4170,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 36.83) (xy 233.68 40.64)
+			(xy 232.41 36.83) (xy 232.41 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4200,7 +4190,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 25.4) (xy 233.68 29.21)
+			(xy 232.41 25.4) (xy 232.41 29.21)
 		)
 		(stroke
 			(width 0)
@@ -4220,7 +4210,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 49.53) (xy 160.02 49.53)
+			(xy 205.74 49.53) (xy 160.02 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4230,7 +4220,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 25.4) (xy 233.68 25.4)
+			(xy 217.17 25.4) (xy 232.41 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4580,7 +4570,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 25.4) (xy 246.38 25.4)
+			(xy 242.57 25.4) (xy 245.11 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4590,7 +4580,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 54.61) (xy 172.72 54.61)
+			(xy 160.02 54.61) (xy 173.99 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4610,7 +4600,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 49.53) (xy 207.01 60.96)
+			(xy 205.74 49.53) (xy 205.74 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4660,7 +4650,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 34.29) (xy 207.01 25.4)
+			(xy 205.74 34.29) (xy 205.74 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4690,7 +4680,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 25.4) (xy 210.82 25.4)
+			(xy 205.74 25.4) (xy 209.55 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4720,7 +4710,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 36.83) (xy 246.38 40.64)
+			(xy 245.11 36.83) (xy 245.11 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4750,7 +4740,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 25.4) (xy 207.01 25.4)
+			(xy 195.58 25.4) (xy 205.74 25.4)
 		)
 		(stroke
 			(width 0)
@@ -4790,7 +4780,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 68.58) (xy 207.01 78.74)
+			(xy 205.74 68.58) (xy 205.74 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4850,7 +4840,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 36.83) (xy 222.25 40.64)
+			(xy 220.98 36.83) (xy 220.98 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4900,7 +4890,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 25.4) (xy 246.38 29.21)
+			(xy 245.11 25.4) (xy 245.11 29.21)
 		)
 		(stroke
 			(width 0)
@@ -4980,7 +4970,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 25.4) (xy 257.81 25.4)
+			(xy 245.11 25.4) (xy 256.54 25.4)
 		)
 		(stroke
 			(width 0)
@@ -5010,7 +5000,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 78.74) (xy 163.83 78.74)
+			(xy 163.83 78.74) (xy 205.74 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5030,7 +5020,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 50.8) (xy 133.35 55.88)
+			(xy 132.08 50.8) (xy 132.08 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5100,7 +5090,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 25.4) (xy 222.25 29.21)
+			(xy 220.98 25.4) (xy 220.98 29.21)
 		)
 		(stroke
 			(width 0)
@@ -5150,7 +5140,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 55.88) (xy 133.35 78.74)
+			(xy 132.08 55.88) (xy 132.08 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5160,7 +5150,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 40.64) (xy 246.38 40.64)
+			(xy 232.41 40.64) (xy 245.11 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5200,7 +5190,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 40.64) (xy 257.81 40.64)
+			(xy 245.11 40.64) (xy 256.54 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5230,7 +5220,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 40.64) (xy 257.81 36.83)
+			(xy 256.54 40.64) (xy 256.54 36.83)
 		)
 		(stroke
 			(width 0)
@@ -5250,7 +5240,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 50.8) (xy 133.35 50.8)
+			(xy 135.89 50.8) (xy 132.08 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5350,7 +5340,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 55.88) (xy 133.35 55.88)
+			(xy 135.89 55.88) (xy 132.08 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5400,7 +5390,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 25.4) (xy 257.81 29.21)
+			(xy 256.54 25.4) (xy 256.54 29.21)
 		)
 		(stroke
 			(width 0)
@@ -5420,7 +5410,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 25.4) (xy 260.35 25.4)
+			(xy 256.54 25.4) (xy 259.08 25.4)
 		)
 		(stroke
 			(width 0)
@@ -5636,7 +5626,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 207.01 64.77 0)
+		(at 205.74 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5647,7 +5637,7 @@
 		(fields_autoplaced yes)
 		(uuid "03f98920-4cf4-4394-9050-b0300e846f3c")
 		(property "Reference" "R13"
-			(at 209.55 63.5 0)
+			(at 208.28 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5658,7 +5648,7 @@
 			)
 		)
 		(property "Value" "191k"
-			(at 209.55 66.04 0)
+			(at 208.28 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5669,7 +5659,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 208.026 65.024 90)
+			(at 206.756 65.024 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5680,7 +5670,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 64.77 0)
+			(at 205.74 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5691,7 +5681,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 207.01 64.77 0)
+			(at 205.74 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5702,7 +5692,7 @@
 			)
 		)
 		(property "MPN" "RT0402BRD07191KL"
-			(at 207.01 64.77 0)
+			(at 205.74 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5713,7 +5703,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C852583"
-			(at 207.01 64.77 0)
+			(at 205.74 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5724,7 +5714,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 207.01 64.77 0)
+			(at 205.74 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5751,7 +5741,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 222.25 33.02 0)
+		(at 220.98 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5762,7 +5752,7 @@
 		(fields_autoplaced yes)
 		(uuid "04b1285d-42e1-41ce-abb7-15ec1abc9bc2")
 		(property "Reference" "C13"
-			(at 226.06 31.75 0)
+			(at 224.79 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5773,7 +5763,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 226.06 34.29 0)
+			(at 224.79 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5784,7 +5774,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 223.2152 36.83 0)
+			(at 221.9452 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5795,7 +5785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 33.02 0)
+			(at 220.98 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5806,7 +5796,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 222.25 33.02 0)
+			(at 220.98 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5817,7 +5807,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 222.25 33.02 0)
+			(at 220.98 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5828,7 +5818,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C307331"
-			(at 222.25 33.02 0)
+			(at 220.98 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5839,7 +5829,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 222.25 33.02 0)
+			(at 220.98 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8169,7 +8159,7 @@
 	)
 	(symbol
 		(lib_id "Device:L_Ferrite")
-		(at 240.03 25.4 90)
+		(at 238.76 25.4 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8180,7 +8170,7 @@
 		(fields_autoplaced yes)
 		(uuid "59eaee4c-7c4c-4190-a1c2-9f32c9415ff7")
 		(property "Reference" "L3"
-			(at 240.03 19.05 90)
+			(at 238.76 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8190,7 +8180,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 240.03 21.59 90)
+			(at 238.76 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8200,7 +8190,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 240.03 25.4 0)
+			(at 238.76 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8211,7 +8201,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 25.4 0)
+			(at 238.76 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8222,7 +8212,7 @@
 			)
 		)
 		(property "Description" "Inductor with ferrite core"
-			(at 240.03 25.4 0)
+			(at 238.76 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8233,7 +8223,7 @@
 			)
 		)
 		(property "MPN" "BLM18BD102SN1D"
-			(at 240.03 25.4 90)
+			(at 238.76 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8244,7 +8234,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C78748"
-			(at 240.03 25.4 90)
+			(at 238.76 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8255,7 +8245,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 240.03 25.4 90)
+			(at 238.76 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8632,7 +8622,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 207.01 38.1 0)
+		(at 205.74 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8643,7 +8633,7 @@
 		(fields_autoplaced yes)
 		(uuid "6965ba32-1d76-4e27-80f6-b7eeb544c571")
 		(property "Reference" "R12"
-			(at 209.55 36.83 0)
+			(at 208.28 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8654,7 +8644,7 @@
 			)
 		)
 		(property "Value" "1Meg"
-			(at 209.55 39.37 0)
+			(at 208.28 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8665,7 +8655,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 208.026 38.354 90)
+			(at 206.756 38.354 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8676,7 +8666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 38.1 0)
+			(at 205.74 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8687,7 +8677,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 207.01 38.1 0)
+			(at 205.74 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8698,7 +8688,7 @@
 			)
 		)
 		(property "MPN" "MCS0402MD1004BE000"
-			(at 207.01 38.1 0)
+			(at 205.74 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8709,7 +8699,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C4334825"
-			(at 207.01 38.1 0)
+			(at 205.74 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8720,7 +8710,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay Intertech"
-			(at 207.01 38.1 0)
+			(at 205.74 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9401,7 +9391,7 @@
 	)
 	(symbol
 		(lib_id "power:-5V")
-		(at 260.35 25.4 270)
+		(at 259.08 25.4 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9412,7 +9402,7 @@
 		(fields_autoplaced yes)
 		(uuid "7a3e48b5-3405-4bc4-b599-c7d753726f8c")
 		(property "Reference" "#PWR018"
-			(at 256.54 25.4 0)
+			(at 255.27 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9423,7 +9413,7 @@
 			)
 		)
 		(property "Value" "-5V"
-			(at 264.16 25.4 90)
+			(at 262.89 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9434,7 +9424,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 25.4 0)
+			(at 259.08 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9445,7 +9435,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 25.4 0)
+			(at 259.08 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9456,7 +9446,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-5V\""
-			(at 260.35 25.4 0)
+			(at 259.08 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9712,7 +9702,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 246.38 33.02 0)
+		(at 245.11 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9723,7 +9713,7 @@
 		(fields_autoplaced yes)
 		(uuid "8641a3d0-1195-46c8-b5c3-ef5ef31b2b3b")
 		(property "Reference" "C18"
-			(at 250.19 31.75 0)
+			(at 248.92 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9734,7 +9724,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 250.19 34.29 0)
+			(at 248.92 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9745,7 +9735,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 247.3452 36.83 0)
+			(at 246.0752 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9756,7 +9746,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 33.02 0)
+			(at 245.11 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9767,7 +9757,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 246.38 33.02 0)
+			(at 245.11 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9778,7 +9768,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 246.38 33.02 0)
+			(at 245.11 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9789,7 +9779,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C307331"
-			(at 246.38 33.02 0)
+			(at 245.11 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9800,7 +9790,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 246.38 33.02 0)
+			(at 245.11 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10446,7 +10436,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 257.81 25.4 0)
+		(at 256.54 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10457,7 +10447,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ba6f6f0-9989-4da9-8999-d1c60f1b3efe")
 		(property "Reference" "TP7"
-			(at 260.35 22.098 0)
+			(at 259.08 22.098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10468,7 +10458,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 255.27 20.828 0)
+			(at 254 20.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10480,7 +10470,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 262.89 25.4 0)
+			(at 261.62 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10491,7 +10481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 25.4 0)
+			(at 261.62 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10502,7 +10492,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 257.81 25.4 0)
+			(at 256.54 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10513,7 +10503,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "~"
-			(at 257.81 25.4 0)
+			(at 256.54 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10524,7 +10514,7 @@
 			)
 		)
 		(property "MPN" "~"
-			(at 257.81 25.4 0)
+			(at 256.54 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10535,7 +10525,7 @@
 			)
 		)
 		(property "Manufacturer" "~"
-			(at 257.81 25.4 0)
+			(at 256.54 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11400,7 +11390,7 @@
 	)
 	(symbol
 		(lib_id "Device:L_Ferrite")
-		(at 214.63 25.4 90)
+		(at 213.36 25.4 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11411,7 +11401,7 @@
 		(fields_autoplaced yes)
 		(uuid "d3c0030d-c50e-4fa8-aa4f-21fc46b22573")
 		(property "Reference" "L2"
-			(at 214.63 19.05 90)
+			(at 213.36 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11421,7 +11411,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 214.63 21.59 90)
+			(at 213.36 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11431,7 +11421,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 214.63 25.4 0)
+			(at 213.36 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11442,7 +11432,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 25.4 0)
+			(at 213.36 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11453,7 +11443,7 @@
 			)
 		)
 		(property "Description" "Inductor with ferrite core"
-			(at 214.63 25.4 0)
+			(at 213.36 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11464,7 +11454,7 @@
 			)
 		)
 		(property "MPN" "BLM18BD102SN1D"
-			(at 214.63 25.4 90)
+			(at 213.36 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11475,7 +11465,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C78748"
-			(at 214.63 25.4 90)
+			(at 213.36 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11486,7 +11476,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 214.63 25.4 90)
+			(at 213.36 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11513,7 +11503,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 233.68 33.02 0)
+		(at 232.41 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11524,7 +11514,7 @@
 		(fields_autoplaced yes)
 		(uuid "d5e75722-4be3-4e57-8666-d693b8f1de27")
 		(property "Reference" "C19"
-			(at 237.49 31.75 0)
+			(at 236.22 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11535,7 +11525,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 237.49 34.29 0)
+			(at 236.22 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11546,7 +11536,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 234.6452 36.83 0)
+			(at 233.3752 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11557,7 +11547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 33.02 0)
+			(at 232.41 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11568,7 +11558,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 233.68 33.02 0)
+			(at 232.41 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11579,7 +11569,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 233.68 33.02 0)
+			(at 232.41 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11590,7 +11580,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C307331"
-			(at 233.68 33.02 0)
+			(at 232.41 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11601,7 +11591,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 233.68 33.02 0)
+			(at 232.41 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12476,7 +12466,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 222.25 41.91 0)
+		(at 220.98 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12487,7 +12477,7 @@
 		(fields_autoplaced yes)
 		(uuid "f29d0169-5105-4285-bd13-90c7cb833d23")
 		(property "Reference" "#PWR022"
-			(at 222.25 48.26 0)
+			(at 220.98 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12498,7 +12488,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 222.25 46.99 0)
+			(at 220.98 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12508,7 +12498,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 222.25 41.91 0)
+			(at 220.98 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12519,7 +12509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 41.91 0)
+			(at 220.98 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12530,7 +12520,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 222.25 41.91 0)
+			(at 220.98 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12815,7 +12805,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 257.81 33.02 0)
+		(at 256.54 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12826,7 +12816,7 @@
 		(fields_autoplaced yes)
 		(uuid "f9f6550a-b341-4670-8fcc-c1ab13708788")
 		(property "Reference" "C20"
-			(at 261.62 31.75 0)
+			(at 260.35 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12837,7 +12827,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 261.62 34.29 0)
+			(at 260.35 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12848,7 +12838,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 258.7752 36.83 0)
+			(at 257.5052 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12859,7 +12849,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 33.02 0)
+			(at 256.54 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12870,7 +12860,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 257.81 33.02 0)
+			(at 256.54 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12881,7 +12871,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 257.81 33.02 0)
+			(at 256.54 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12892,7 +12882,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C307331"
-			(at 257.81 33.02 0)
+			(at 256.54 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12903,7 +12893,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 257.81 33.02 0)
+			(at 256.54 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
