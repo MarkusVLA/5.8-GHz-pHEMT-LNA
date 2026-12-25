@@ -9424,7 +9424,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "be1c760a-279d-4d0d-8b4c-a78ad072a359")
 		(property "Reference" "J2"
 			(at 241.3 139.9932 0)
@@ -9539,7 +9539,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be7d5594-325d-45d4-a64c-002b8a602737")
 		(property "Reference" "J1"
