@@ -1,6 +1,6 @@
 <QucsStudio Schematic 5.9>
 <Properties>
-View=-413.231,-632.703,1750.46,971,1.07526,285,430
+View=-413.231,-632.02,1750.46,971,0.92165,148,397
 Grid=10,10,1
 DataSet=*.dat
 DataDisplay=*.dpl
@@ -97,7 +97,7 @@ MTEE MS17 1 1210 0 -26 -110 0 "Subst1"1"1.08 mm"1"1.08 mm"1"1.08 mm"1"showNumber
 	<"s11dB" "" #ff0000 2 3 0 0 0 1 "">
 	  <Mkr 5.76942e+09 360 -360 3 1 0 0 0 50>
 	<"s22dB" "" #0000ff 2 3 0 0 0 1 "">
-	  <Mkr 6.10025e+09 370 -130 3 1 0 0 0 50>
+	  <Mkr 5.71429e+09 370 -130 3 1 0 0 0 50>
 </Rect>
 </Diagrams>
 <Paintings>
