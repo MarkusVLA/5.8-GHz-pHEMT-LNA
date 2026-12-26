@@ -1,5 +1,0 @@
-# netlist created by uSimmics 5.9
-P1"1"con_2"_net0"gnd
-X1"C:/users/markus/Documents/FMCW/sim/s2p_CE3512K2/CE3512K2_v01_2-26G_3V_30mA.s2p"SOT23"gnd"_net5"_net6
-R1"27 Ω"SMD0402"_net6"_net11
-P2"2"con_2"_net12"gnd
