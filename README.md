@@ -43,3 +43,13 @@ Complete KiCad design files are included in the `/KiCad` directory and simulatio
 <!-- As mentioned, most of the amplifier design was done using uSimmics, which is a great free software and works well for this kind of simple design. However I am interested in developing a workflow for designing microwave components based on [GDSFactory](https://gdsfactory.com/) and [SAX](https://gdsfactory.github.io/sax/) with model augmentation from real measurements and [PALACE](https://awslabs.github.io/palace/stable/) simulations.
 
 With a PDK for RO4350B substrate, this chip design framework could be useful for on-PCB design as well. -->
+
+## License
+Copyright (c) 2026 Markus Lång
+
+This design is licensed under the CERN Open Hardware Licence Version 2 - Permissive
+(CERN-OHL-P-2.0). See [LICENSE](LICENSE). It is provided without any warranty.
+
+Source: https://github.com/MarkusVLA/5.8-GHz-pHEMT-LNA
+
+Third-party component models and data remain under their owners' terms.
